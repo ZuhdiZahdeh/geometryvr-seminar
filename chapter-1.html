@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الفصل الأول | الإطار العام للدراسة | GeometryVR</title>
+<style>
+@font-face{font-family:Noto;src:url('arabic-regular.ttf') format('truetype');font-display:swap}
+@font-face{font-family:Noto;src:url('arabic-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7f3;color:#10293d;font:18px/2 Noto,Tahoma,Arial,sans-serif}
+a{color:#166f70;text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{color:#984312;text-decoration:underline}
+:focus-visible{outline:3px solid #ba511a;outline-offset:3px}
+.wrap{width:min(1160px,94%);margin:auto}
+.mast{background:white;border-bottom:1px solid #cddedd}
+.bar,footer{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;font-weight:700;font-size:15px}
+.bar{min-height:68px;padding-block:8px}
+.bar a,footer a,aside a{text-decoration:none}
+.brand{font:800 23px/1 Arial,sans-serif;letter-spacing:-1px;color:#10293d}
+.brand span{color:#bd5019}
+.pdf{margin-inline-start:auto;padding:5px 14px;background:#166f70;border-radius:8px;color:white}
+.pdf:hover{background:#10293d;color:white}
+main{display:grid;grid-template-columns:277px minmax(0,1fr);gap:22px;padding-block:24px;align-items:start}
+aside{position:sticky;top:15px;z-index:2}
+article,details{background:#fff;border:1px solid #d7e4e0;border-radius:14px;overflow-wrap:anywhere}
+details{font-size:15px;overflow:hidden}
+summary{background:#e2f3ef;padding:12px 16px;font-weight:700;color:#115858;cursor:pointer}
+summary:focus-visible{outline-offset:-4px}
+aside nav{max-height:calc(100dvh - 118px);padding:8px 14px 16px;overflow:auto;overscroll-behavior:contain}
+aside a{display:block;line-height:1.75;padding:8px 4px}
+aside a.major{color:#10293d;font-weight:700;margin-top:4px;border-top:1px solid #dce8e6;padding-top:12px}
+aside a.minor{padding-inline-start:14px;font-size:14px}
+aside a:hover,aside a[aria-current]{background:#f4f8f6;border-radius:4px}
+article{min-width:0;padding:clamp(22px,4vw,56px)}
+article p{margin:0 0 1em;white-space:pre-line}
+[lang=en],[lang=he]{font-family:Arial,sans-serif;line-height:1.65}
+article>p[lang=en]{font-size:17px}
+.cover{text-align:center;padding-bottom:22px}
+.cover p{margin:0}
+.cover .series,.cover .date{font-size:15px;color:#166f70}
+.cover .chapter{font-size:20px;margin-top:18px}
+h1{font-size:clamp(27px,3.3vw,40px);line-height:1.65;margin:0 0 18px}
+h1:after{content:"";width:54px;height:4px;border-radius:4px;background:#ff9759;display:block;margin:16px auto}
+.cover .topic{font-size:clamp(18px,2vw,22px);line-height:1.8}
+.cover .translation{font-size:16px;margin:12px auto;color:#405866;max-width:60ch}
+.cover .author{margin-top:22px}
+.cover .date{margin-top:10px}
+h2,h3{line-height:1.7;scroll-margin-top:1em}
+h2{border-top:1px solid #b9d5cf;padding-top:22px;color:#10293d;font-size:1.45em;margin:1.4em 0 .7em}
+h3{font-size:1.14em;color:#166f70;margin:1.25em 0 .5em}
+h2:target,h3:target{border-inline-start:4px solid #ff9759;padding-inline-start:12px}
+.caption{font-weight:bold;font-size:16px;margin:1.4em 0 .4em}
+.table{overflow-x:auto;margin-bottom:1.5em;border:1px solid #cddedd;border-radius:8px}
+.hint{display:none}
+table{border-collapse:collapse;min-width:560px;width:100%;font-size:16px;line-height:1.8}
+table.wide{min-width:680px}
+th,td{padding:11px 13px;border:1px solid #dce8e6;text-align:start;vertical-align:top}
+th{background:#166f70;color:white}
+tr:nth-child(even){background:#f4f8f6}
+td p,th p{margin:0}
+footer{margin-top:34px;padding-top:20px;border-top:1px solid #b9d5cf}
+.skip{position:fixed;top:-200px;background:white;padding:8px;z-index:3}
+.skip:focus{top:6px;right:8px}
+@media(max-width:940px){
+main{display:block;padding-top:10px}
+aside{top:0;margin-bottom:10px}
+aside nav{max-height:54dvh}
+summary{padding:8px 14px}
+h2,h3,#contents{scroll-margin-top:72px}
+}
+@media screen and (max-width:770px){
+.hint{display:block;color:#166f70;font-size:14px;margin-bottom:6px}
+}
+@media(max-width:590px){
+body{font-size:17px}
+article{padding:22px 16px}
+.brand{font-size:18px}
+.bar,footer{font-size:13px;gap:7px}
+.pdf{padding:5px 9px}
+.bar{min-height:56px}
+.cover .translation{font-size:15px}
+}
+@media print{
+body{background:white;font:12pt/1.7 Noto,Tahoma,Arial,sans-serif}
+.mast,aside,footer,.skip{display:none}
+main,.wrap,article{display:block;width:100%;border:none;margin:0;padding:0}
+.table{overflow:visible}
+table,table.wide{min-width:0;font-size:10pt}
+th{color:#10293d}
+tr{break-inside:avoid}
+h2,h3,.caption{break-after:avoid}
+}
+</style></head>
+<body id="top"><a class="skip" href="#contents">انتقل إلى نص الفصل</a>
+<header class="mast"><div class="wrap bar"><a class="brand" dir="ltr" href="index.html">Geometry<span>VR</span></a>
+<a href="index.html#chapters">فصول السمينار</a><a class="pdf" href="chapter-1-g7.pdf">نسخة PDF</a></div></header>
+<main class="wrap"><aside><details><summary>فهرس الفصل</summary><nav aria-label="فهرس الفصل"><a class="major" href="#section-1">١. مقدّمة الدراسة</a><a class="major" href="#section-2">٢. مشكلة الدراسة</a><a class="minor" href="#section-3">السؤال الرئيس</a><a class="major" href="#section-4">٣. أسئلة الدراسة الفرعية</a><a class="major" href="#section-5">٤. فرضيات الدراسة</a><a class="major" href="#section-6">٥. أهداف الدراسة</a><a class="major" href="#section-7">٦. أهمية الدراسة</a><a class="major" href="#section-8">٧. حدود الدراسة ومحدّداتها</a><a class="minor" href="#section-9">٧٫١ الحدود الموضوعية والمنهاجية</a><a class="minor" href="#section-10">٧٫٢ الحدود المكانية والبشرية</a><a class="minor" href="#section-11">٧٫٣ الحدود الزمنية</a><a class="minor" href="#section-12">٧٫٤ محدّدات التفسير والتعميم</a><a class="major" href="#section-13">٨. متغيّرات الدراسة وتعريفاتها الإجرائية</a><a class="minor" href="#section-14">٨٫١ طريقة التدريس</a><a class="minor" href="#section-15">٨٫٢ الفهم المفاهيمي للحجم</a><a class="minor" href="#section-16">٨٫٣ الاحتفاظ بالفهم المفاهيمي للحجم</a><a class="minor" href="#section-17">٨٫٤ أثر توظيف الواقع الافتراضي الغامر</a><a class="minor" href="#section-18">قراءة مستوى الاحتفاظ والتغيّر في الأداء</a><a class="major" href="#section-19">٩. المنطلق المنهجي والتنظيم الإجرائي</a><a class="minor" href="#section-20">٩٫١ توزيع الشُّعب وأدوار التنفيذ</a><a class="minor" href="#section-21">٩٫٢ تكافؤ فرص التعلّم</a><a class="minor" href="#section-22">٩٫٣ ما سبق القياس الأول في الشعبة «ب»</a><a class="minor" href="#section-23">كيف يُستكمل القياس؟</a><a class="minor" href="#section-24">٩٫٤ مواقيت القياس ومحتواه</a><a class="minor" href="#section-25">من أيّ يوم يُحسب موعد الاختبار المؤجّل؟</a><a class="minor" href="#section-26">٩٫٥ المقابلات المصغّرة وتفسير الأخطاء</a><a class="minor" href="#section-27">كيف يفسّر الطالب ثبات الحجم عند تغيير القاعدة؟</a><a class="minor" href="#section-28">٩٫٦ جودة القياس وضوابط التحليل</a><a class="minor" href="#section-29">تفسير إجابتين لهما الناتج نفسه</a><a class="major" href="#section-30">١٠. خلاصة الفصل</a><a class="major" href="#section-31">المراجع</a><a class="minor" href="#section-32">الدراسات والمراجع النظرية</a><a class="minor" href="#section-33">وثائق الدراسة وموقعها</a></nav></details></aside>
+<article id="contents"><header class="cover"><p dir="rtl" lang="ar" class="series"><strong>سمينار الرياضيات في التربية</strong></p>
+<p dir="rtl" lang="ar" class="chapter"><strong>الفصل الأول</strong></p>
+<h1 dir="rtl" lang="ar" class="title"><strong>الإطار العام للدراسة</strong></h1>
+<p dir="rtl" lang="ar" class="topic"><strong>أثر توظيف الواقع الافتراضي الغامر
+في تنمية الفهم المفاهيمي للحجم والاحتفاظ به
+لدى طلبة الصف السابع الأساسي</strong></p>
+<p dir="ltr" lang="en" class="translation">The Effect of Using Immersive Virtual Reality on the Development and Retention of Conceptual Understanding of Volume among Seventh-Grade Students</p>
+<p dir="rtl" lang="he" class="translation">השפעת השימוש במציאות מדומה אימרסיבית על פיתוח ההבנה המושגית של נפח ושימורה
+בקרב תלמידי כיתה ז׳</p>
+<p dir="rtl" lang="ar" class="author"><strong>إعداد الباحث زهدي زاهدة</strong></p>
+<p dir="rtl" lang="ar" class="supervisor">إشراف الدكتورة إيناس العيسى</p>
+<p dir="rtl" lang="ar" class="school">الكلية الإبراهيمية، القدس</p>
+<p dir="rtl" lang="ar" class="date"><strong>نسخة منقّحة في ١٨ كانون الأول ٢٠٢٦</strong></p>
+</header>
+<h2 dir="rtl" lang="ar" id="section-1" tabindex="-1"><strong>١. مقدّمة الدراسة</strong></h2>
+<p dir="rtl" lang="ar" >في مثال تمهيدي مقترح للسمينار، يتّفق طالبان على أن حجم متوازي مستطيلات طوله ٣ سم، وعرضه ٢ سم، وارتفاعه ٢ سم، يساوي ١٢ سم³. يفسّر الأول إجابته بقوله «ضربت الأعداد الثلاثة»، ويرسم الثاني صفّين في كل منهما ثلاثة مكعّبات، ثم يرسم طبقة ثانية مماثلة. يتّفق الطالبان في الناتج، لكن رسم الثاني يبيّن ما يمثّله كل عامل في عملية الضرب. أمّا الأول فيحتاج المعلّم إلى سؤاله عن معنى الأعداد قبل أن يحكم على فهمه.</p>
+<p dir="rtl" lang="ar" >يبدأ فهم الحجم بإدراك مقدار الحيّز الذي يشغله الجسم، ثم باختيار وحدة تملأ نسخها الحيّز من غير فجوات أو تداخل. وعندما ينظّم الطالب المكعّبات في صفوف وطبقات، يستطيع أن يستدلّ على عدد الوحدات التي لا يراها. عندئذ يصبح لضرب الطول في العرض معنى يتصل ببناء طبقة واحدة، وللضرب في الارتفاع معنى يتصل بتكرارها، حين تُقاس الأبعاد بوحدة الطول نفسها ويكون طول حرف مكعّب الوحدة مساويًا لها.</p>
+<p dir="rtl" lang="ar" >تُظهر مقابلات باتيستا وكليمنتس مع طلبة من الصفّين الثالث والخامس أن بعضهم يرى في الرسم مجموعة أوجه منفصلة، بينما يدرك آخرون بناءً يملأ الحيّز <bdi dir="ltr" lang="en">(Battista &amp; Clements, 1996)</bdi>. وفي دراسة ريفينا وزملائها، عدّ رافيف ٤٢ مكعّبًا في بناء يضمّ ٣٠، وفسّر الباحثون ذلك باحتمال تكرار العدّ عند الانتقال بين جهات البناء <bdi dir="ltr" lang="en">(Revina et al., 2011, p. 140)</bdi>. يكشف تتبّع العدّ هنا عن مشكلة في الربط بين المناظر يصعب تحديدها من العدد وحده.</p>
+<p dir="rtl" lang="ar" >يتيح الواقع الافتراضي الغامر للطالب تغيير زاوية النظر وبناء طبقة ومراجعة توقّعه. ووفق النموذج المعرفي الوجداني للتعلّم الغامر <bdi dir="ltr" lang="en">(CAMIL)</bdi>، تتصل خبرة الحضور وإحساس المتعلّم بالتحكّم بعمليات منها الانتباه إلى المهمة وإدارة العبء المعرفي <bdi dir="ltr" lang="en">(Makransky &amp; Petersen, 2021)</bdi>. وقد تشغل معالجة أدوات التحكّم بعض هذا الانتباه، فتبرز أهمية أن يتبع البناء سؤال رياضي يطلب من الطالب تفسير ما فعله.</p>
+<p dir="rtl" lang="ar" >ويظلّ نجاح الطالب في موقف التدريب دليلًا محدودًا على ما سيستطيع تفسيره بعد انقضاء فترة من الزمن. يميّز سودرستروم وبيورك بين الأداء الملحوظ أثناء التعلّم والتغيّر الذي يستمرّ بعده <bdi dir="ltr" lang="en">(Soderstrom &amp; Bjork, 2015)</bdi>. ومن هنا تجمع الدراسة بين قياس الفهم بعد التدريس والعودة إلى قياسه في مهمّات مناظرة بعد فاصل زمني.</p>
+<p dir="rtl" lang="ar" >في الكلية الإبراهيمية بالقدس، يتدرّج طلبة السابع في تطبيق «مُجسَّم» من بناء الطبقات إلى تبرير القانون. يمكن أن يوضّح الطالب كيف تتكوّن ٢٤ وحدة مكعّبة من ثلاث طبقات في كلّ منها ثمانية مكعّبات. ثم يُسأل كيف يعيد بناء المجسّم بالعدد نفسه إذا اتّسعت القاعدة لاثني عشر مكعّبًا. يقتضي الجواب أن يدرك أنّ طبقتين تكفيان، وأن يفسّر كيف عوّض اتّساع القاعدة نقصان الارتفاع.</p>
+<p dir="rtl" lang="ar" >تفحص الدراسة ما يستطيع الطالب شرحه خارج بيئة البناء. وتساعد المقابلات المصغّرة على فهم اختلاف طرائق الحل حتى حين تتساوى درجات الطلبة.</p>
+<h2 dir="rtl" lang="ar" id="section-2" tabindex="-1"><strong>٢. مشكلة الدراسة</strong></h2>
+<p dir="rtl" lang="ar" >في درس الحجم، قد يعدّ الطالب مربّعات الوجه العلوي ويكتب عددها جوابًا عن حجم المجسّم. وقد يصل إلى الجواب الصحيح بضرب الأبعاد ثم يكتب الوحدة المربّعة. يقتضي المثال الأول فحص إدراك الطالب لما يقع أسفل الطبقة الظاهرة، ويقتضي الثاني فحص المعنى الذي يعطيه لوحدة القياس. وهذان احتمالان للتشخيص يُتحقّق منهما في إجابات الطلبة، ولا يُفترض شيوعهما في المدرسة قبل جمع البيانات.</p>
+<p dir="rtl" lang="ar" >تتيح المكعّبات المحسوسة والبيئة الغامرة كلتاهما بناء المجسّم وفحصه. وتتمثّل المشكلة البحثية في تحديد ما يضيفه توظيف تطبيق «مُجسَّم» إلى قدرة طالب السابع على تفسير الحجم بعد التدريس، ومدى استمرار هذا الفهم عند عودته إلى مسألة جديدة. وتتطلّب المقارنة تكافؤ الأهداف والزمن وفرص البناء والتفسير والتغذية الراجعة بين المجموعتين.</p>
+<p dir="rtl" lang="ar" >قد يعرف الطالب قانون الحجم من دروس سابقة، وقد يتعلّم شيئًا من مشاهدة حلّ أو من أول محاولة للبناء بالنظارة. وقد بدأ بعض طلبة الشعبة «ب» البناء أو شاهدوا الحلّ قبل إجراء الاختبار القبلي. لذلك تميّز الدراسة بين ما يعرفه الطالب عند القياس الأول وما كان يعرفه قبل أيّ نشاط في البرنامج.</p>
+<h3 dir="rtl" lang="ar" id="section-3" tabindex="-1"><strong>السؤال الرئيس</strong></h3>
+<p dir="rtl" lang="ar" ><strong>ما أثر توظيف الواقع الافتراضي الغامر، مقارنةً بالتدريس الصفي باستخدام النماذج المحسوسة، في تنمية الفهم المفاهيمي للحجم والاحتفاظ به لدى طلبة الصف السابع الأساسي في الكلية الإبراهيمية بالقدس؟</strong></p>
+<h2 dir="rtl" lang="ar" id="section-4" tabindex="-1"><strong>٣. أسئلة الدراسة الفرعية</strong></h2>
+<p dir="rtl" lang="ar" >١. ما أثر طريقة التدريس في تنمية الفهم المفاهيمي للحجم لدى طلبة الصف السابع الأساسي في الاختبار البعدي؟</p>
+<p dir="rtl" lang="ar" >٢. ما أثر طريقة التدريس في الاحتفاظ بالفهم المفاهيمي للحجم بعد ثلاثة أسابيع من الاختبار البعدي؟</p>
+<p dir="rtl" lang="ar" >٣. كيف يتغيّر مستوى الفهم المفاهيمي للحجم بين الاختبارين البعدي والمؤجّل في كلّ مجموعة؟</p>
+<p dir="rtl" lang="ar" >٤. ما أنماط الفهم والأخطاء المفاهيمية التي تكشفها إجابات الطلبة ورسوماتهم وتفسيراتهم في كلّ طريقة؟</p>
+<h2 dir="rtl" lang="ar" id="section-5" tabindex="-1"><strong>٤. فرضيات الدراسة</strong></h2>
+<p dir="rtl" lang="ar" >تقابل الفرضيتان الصفريتان الآتيتان السؤالين الأول والثاني. وتتناولان الفروق بين مجموعتَي الواقع الافتراضي الغامر والتدريس الصفي بالمحسوسات وفق التخصيص الأصلي للشُّعب. تُفسَّر هذه الفروق في ضوء ما تلقّته كلّ شعبة فعليًا قبل القياس الأول وبعده.</p>
+<p dir="rtl" lang="ar" >الفرضية الأولى. لا يوجد فرق ذو دلالة إحصائية بين متوسطَي درجات المجموعتين في الاختبار البعدي للفهم المفاهيمي للحجم.</p>
+<p dir="rtl" lang="ar" >الفرضية الثانية. لا يوجد فرق ذو دلالة إحصائية بين متوسطَي درجات المجموعتين في اختبار الفهم المفاهيمي للحجم المؤجّل بعد ثلاثة أسابيع من الاختبار البعدي.</p>
+<p dir="rtl" lang="ar" >تُعطى الأولوية لتقدير الفروق ووصفها لأنّ عدد الشُّعب محدود. ويُجاب عن السؤال الثالث بوصف التغيّر في كلّ مجموعة، وعن الرابع بتحليل الحلول والرسوم والمقابلات.</p>
+<h2 dir="rtl" lang="ar" id="section-6" tabindex="-1"><strong>٥. أهداف الدراسة</strong></h2>
+<p dir="rtl" lang="ar" >تهدف الدراسة إلى تقدير الفرق بين طريقتَي تدريس الحجم في الفهم الذي يظهره طلبة السابع عند نهاية البرنامج، وفي الفهم الذي يبقى بعد ثلاثة أسابيع من القياس البعدي. وتتابع مقدار التغيّر لدى الطلبة أنفسهم في كلّ مجموعة عند حلّ مهمّات متناظرة.</p>
+<p dir="rtl" lang="ar" >وتهدف إلى تفسير طرائق العدّ وبناء الطبقات وتبرير القانون واختيار الوحدة. وتساعد مقارنة ما يكتبه الطالب ويرسمه بما يشرحه في المقابلة على تحديد مواضع تحسين التوجيه في «مُجسَّم» وفي الدرس الصفي المقابل.</p>
+<h2 dir="rtl" lang="ar" id="section-7" tabindex="-1"><strong>٦. أهمية الدراسة</strong></h2>
+<p dir="rtl" lang="ar" >نظريًا، تربط الدراسة معنى الحجم بتنظيم الوحدات في الحيّز، وتتابع بقاء هذا المعنى بعد انقضاء زمن على التدريس. ويساعد ذلك على تفسير ما يتغيّر حين ينتقل الطالب من العدّ إلى استعمال القانون.</p>
+<p dir="rtl" lang="ar" >تطبيقيًا، تساعد معرفة سبب الخطأ المعلّمة على اختيار سؤال متابعة مناسب. فالطالب الذي أغفل طبقة يحتاج إلى فحص موضع الوحدات، وقد يحتاج من كتب سم² إلى مقارنة تغطية وجه بملء حيّز.</p>
+<p dir="rtl" lang="ar" >منهجيًا، يتيح الجمع بين الاختبارات المستقلة والمقابلات فحص ما وراء الدرجة، ويقلّل فصل القياس عن التطبيق من أثر مهارة استخدام وحدة التحكّم في تقدير الفهم الرياضي.</p>
+<h2 dir="rtl" lang="ar" id="section-8" tabindex="-1"><strong>٧. حدود الدراسة ومحدّداتها</strong></h2>
+<h3 dir="rtl" lang="ar" id="section-9" tabindex="-1"><strong>٧٫١ الحدود الموضوعية والمنهاجية</strong></h3>
+<p dir="rtl" lang="ar" >تبحث الدراسة حجم المكعّب ومتوازي المستطيلات وفق منهاج الصف السابع. ويخدم تعرّف الأوجه والأحرف والرؤوس تحديد الأبعاد والتمييز بين الوجه والجسم. وتُستبعد تسمية هذه العناصر من درجة الفهم المفاهيمي للحجم.</p>
+<p dir="rtl" lang="ar" >تشمل الخطّة المستويات الخمسة لمسار السابع في موقع السمينار (زاهدة، ٢٠٢٦ج).</p>
+<p dir="rtl" lang="ar" ><strong>جدول ١. محتوى اللقاءات السبعة وصلته بفهم الحجم</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="٧٫١ الحدود الموضوعية والمنهاجية"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>اللقاءات</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>المحتوى التعليمي</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>صلة النشاط بفهم الحجم</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>١ و٢</strong></p></td><td><p dir="rtl" lang="ar" >الفرق بين الشكل والمجسّم، وخصائص المكعّب ومتوازي المستطيلات.</p></td><td><p dir="rtl" lang="ar" >تحديد القاعدة وتمييز السطح من الحيّز.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>٣</strong></p></td><td><p dir="rtl" lang="ar" >مكعّب الوحدة والصفوف والطبقات.</p></td><td><p dir="rtl" lang="ar" >عدّ الوحدات الظاهرة والمخفيّة دون تكرار.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>٤ و٥</strong></p></td><td><p dir="rtl" lang="ar" >حجم متوازي المستطيلات، وحجم المكعّب ومساحة وجهه.</p></td><td><p dir="rtl" lang="ar" >تبرير ضرب الأبعاد وتكعيب طول الحرف، واختيار الوحدة المناسبة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>٦ و٧</strong></p></td><td><p dir="rtl" lang="ar" >مساحة القاعدة والارتفاع، ونقل التعلّم وتحليل الخطأ.</p></td><td><p dir="rtl" lang="ar" >استنتاج بُعد مجهول، وتفسير ثبات الحجم وحساب السعة بالأبعاد الداخلية.</p></td></tr></tbody></table></div>
+<h3 dir="rtl" lang="ar" id="section-10" tabindex="-1"><strong>٧٫٢ الحدود المكانية والبشرية</strong></h3>
+<p dir="rtl" lang="ar" >تعذّر على معلّمتَي الخامس تدريس الحجوم في الوقت المتاح، فاقتصرت الدراسة على شُعب السابع الأربع في الكلية الإبراهيمية بالقدس. ويُوثَّق المشاركون في التجريب الاستطلاعي للأدوات على حدة.</p>
+<h3 dir="rtl" lang="ar" id="section-11" tabindex="-1"><strong>٧٫٣ الحدود الزمنية</strong></h3>
+<p dir="rtl" lang="ar" >يُخطّط خلال العام الدراسي ٢٠٢٦–٢٠٢٧ لسبعة لقاءات تعليمية، مدة كلّ منها ٤٥ دقيقة، بمجموع ٣١٥ دقيقة لكلّ طالب. ويُسجَّل زمن التعلّم الفعلي، بما فيه أيّ نشاط رياضي سبق القياس الأول، منفصلًا عن التدريب التقني.</p>
+<h3 dir="rtl" lang="ar" id="section-12" tabindex="-1"><strong>٧٫٤ محدّدات التفسير والتعميم</strong></h3>
+<p dir="rtl" lang="ar" >يحدّ اقتصار الدراسة على أربع شُعب في مدرسة واحدة من إمكان التعميم. وقد تؤثّر خبرة المعلّمة وحداثة النظارة وتفاوت المساعدة والغياب والمراجعة بين الاختبارين في النتائج. ويصعب فصل أثر خبرة الشعبة «ب» السابقة للقياس عن أثر بقية البرنامج.</p>
+<h2 dir="rtl" lang="ar" id="section-13" tabindex="-1"><strong>٨. متغيّرات الدراسة وتعريفاتها الإجرائية</strong></h2>
+<p dir="rtl" lang="ar" ><strong>جدول ٢. المتغيّرات وأدوارها في الدراسة</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="٨. متغيّرات الدراسة وتعريفاتها الإجرائية"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>الدور البحثي</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>التحديد</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الدليل الإجرائي</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>المتغيّر المستقل</strong></p></td><td><p dir="rtl" lang="ar" >طريقة التدريس</p></td><td><p dir="rtl" lang="ar" >توظيف الواقع الافتراضي الغامر أو التدريس الصفي بالوسائل المحسوسة، بحسب تخصيص الشعبة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>المتغيّر التابع الرئيس</strong></p></td><td><p dir="rtl" lang="ar" >الفهم المفاهيمي للحجم</p></td><td><p dir="rtl" lang="ar" >درجة الطالب في الاختبار البعدي المستقل الذي يتناول مفاهيم الحجم في المستويات الخمسة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>الناتج التابع المؤجّل</strong></p></td><td><p dir="rtl" lang="ar" >الاحتفاظ بالفهم المفاهيمي للحجم</p></td><td><p dir="rtl" lang="ar" >درجة الطالب في الاختبار المؤجّل، مع وصف التغيّر عن البعدي في المهام المتناظرة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>مؤشّر وصفي</strong></p></td><td><p dir="rtl" lang="ar" >الفهم عند القياس الأول</p></td><td><p dir="rtl" lang="ar" >درجة تصف الفهم قبل استكمال البرنامج. تُقرأ في ضوء ما سبقها من تعلّم لدى كلّ شعبة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>مكوّن من مكوّنات الفهم</strong></p></td><td><p dir="rtl" lang="ar" >التنظيم المكاني</p></td><td><p dir="rtl" lang="ar" >تفسير ترتيب الوحدات في صفوف وطبقات والاستدلال على المخفيّ منها دون تكرار العدّ.</p></td></tr></tbody></table></div>
+<h3 dir="rtl" lang="ar" id="section-14" tabindex="-1"><strong>٨٫١ طريقة التدريس</strong></h3>
+<p dir="rtl" lang="ar" >في الواقع الافتراضي الغامر، يتفاعل الطالب عبر النظارة ووحدتَي التحكّم مع مجسّمات ثلاثية الأبعاد في تطبيق «مُجسَّم» الذي يطوّره الباحث. يتوقّع الطالب عدد المكعّبات، ويبني المجسّم ويفحصه ويفسّر النتيجة. ويوثّق الباحث نسخة التطبيق التي استُخدمت في كلّ لقاء.</p>
+<p dir="rtl" lang="ar" >التدريس الصفي المقابل، تستخدم المعلّمة مكعّبات ونماذج محسوسة ورسومًا ومهامّ ورقية لتقديم الهدف نفسه. ويتنبّأ الطالب بالحل ويبني ويفحص ويبرّر، ويحصل على فرص للمراجعة والتغذية الراجعة تكافئ ما يتاح لزميله في المجموعة الغامرة.</p>
+<p dir="rtl" lang="ar" >في مهمّة اختيار صندوق لحيوان، يفحص الطالب الأبعاد الداخلية للصندوق ويقارنها بأبعاد النموذج في الوضع المحدّد. وحين يرفض صندوقًا سعته كافية لأن أحد أبعاده أقصر من المطلوب، يُسأل عن البُعد الذي استند إليه. وتُعرض المسألة في المجموعتين بالأبعاد نفسها.</p>
+<h3 dir="rtl" lang="ar" id="section-15" tabindex="-1"><strong>٨٫٢ الفهم المفاهيمي للحجم</strong></h3>
+<p dir="rtl" lang="ar" >هو قدرة الطالب على تفسير مقدار الحيّز بوحدات مكعّبة متساوية، وربط ترتيب هذه الوحدات بأبعاد المجسّم، وتبرير القانون والوحدة وتطبيقهما في موقف جديد. ويُستدلّ عليه من الحل والرسم والشرح وفق مفتاح تصحيح يميّز صحة الحساب من جودة التفسير.</p>
+<p dir="rtl" lang="ar" >يستعين الطالب بالتصوّر المكاني حين يتخيّل امتداد صفّ خلف صفّ ظاهر. ويُحتسب تفسيره لهذا الامتداد ضمن فهمه للحجم. ولا تتضمّن الدراسة اختبارًا منفصلًا للتصوّر المكاني أو درجة مستقلة لتدوير الأشكال ذهنيًا.</p>
+<h3 dir="rtl" lang="ar" id="section-16" tabindex="-1"><strong>٨٫٣ الاحتفاظ بالفهم المفاهيمي للحجم</strong></h3>
+<p dir="rtl" lang="ar" >يُقصد بالاحتفاظ استمرار قدرة الطالب على تفسير الحجم وتطبيق علاقاته بعد ثلاثة أسابيع من القياس البعدي. ويُقاس بمستوى الفهم في الاختبار المؤجّل. ولِوصف التغيّر، تُطرح الدرجة البعدية من الدرجة المؤجّلة للطالب نفسه في المهمّات القابلة للمقارنة بين الاختبارين.</p>
+<p dir="rtl" lang="ar" >يتّضح الفرق بين المؤشّرين عند مقارنة مجموعتين. ففي مثال افتراضي من عشرين علامة، قد ينخفض متوسط مجموعة من ١٨ إلى ١٦، وينخفض متوسط الأخرى من ١٥ إلى ١٤. تسجّل الأولى مستوى أعلى في القياس المؤجّل، بينما تفقد الثانية علامة واحدة مقابل علامتين للأولى. لذلك لا يكفي ارتفاع المتوسط المؤجّل للقول إن مقدار التراجع كان أصغر. وهذه أعداد توضيحية لا تمثّل نتائج الدراسة أو سلّمها المعتمد.</p>
+<h3 dir="rtl" lang="ar" id="section-17" tabindex="-1"><strong>٨٫٤ أثر توظيف الواقع الافتراضي الغامر</strong></h3>
+<p dir="rtl" lang="ar" >يُقدَّر الأثر بالفرق بين متوسطَي المجموعتين في كلّ من الاختبارين البعدي والمؤجّل، مع مراعاة تخصيص الشُّعب داخل كلّ معلّمة. ويدلّ الفرق على ما ارتبط بالطريقتين كما نُفّذتا، بما فيه التوجيه والممارسة المبكّرة. ويصعب عزو الفرق إلى النظارة وحدها أو تقدير مقدار التحسّن منذ بداية البرنامج دون قياس يسبق التعلّم لدى الجميع.</p>
+<h3 dir="rtl" lang="ar" id="section-18" tabindex="-1"><strong>قراءة مستوى الاحتفاظ والتغيّر في الأداء</strong></h3>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="قراءة مستوى الاحتفاظ والتغيّر في الأداء"><table class="wide" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>المجموعة في المثال</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>المتوسط البعدي</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>المتوسط المؤجّل</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>مقدار التراجع</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>الأولى</strong></p></td><td><p dir="rtl" lang="ar" >١٨ من ٢٠</p></td><td><p dir="rtl" lang="ar" >١٦ من ٢٠</p></td><td><p dir="rtl" lang="ar" >علامتان</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>الثانية</strong></p></td><td><p dir="rtl" lang="ar" >١٥ من ٢٠</p></td><td><p dir="rtl" lang="ar" >١٤ من ٢٠</p></td><td><p dir="rtl" lang="ar" >علامة واحدة</p></td></tr></tbody></table></div>
+<p dir="rtl" lang="ar" >تجيب الدرجة المؤجّلة عن سؤال «ما مستوى الفهم الذي أظهره الطلبة بعد ثلاثة أسابيع؟»، ويصف الفرق بين الدرجتين مقدار التغيّر لدى الطلبة أنفسهم. وتُحسب المقارنة على مهام متناظرة وبسلّم تصحيح مشترك.</p>
+<h2 dir="rtl" lang="ar" id="section-19" tabindex="-1"><strong>٩. المنطلق المنهجي والتنظيم الإجرائي</strong></h2>
+<h3 dir="rtl" lang="ar" id="section-20" tabindex="-1"><strong>٩٫١ توزيع الشُّعب وأدوار التنفيذ</strong></h3>
+<p dir="rtl" lang="ar" >وُزّعت شُعب السابع الأربع بالقرعة ضمن شُعب كلّ معلّمة وفق خطة التنفيذ (زاهدة، ٢٠٢٦أ). وتدرّس كلّ معلّمة شعبة باستخدام «مُجسَّم» وأخرى بالمحسوسات. الشعبة هي وحدة التخصيص، ويُجمع الحلّ والتفسير من كلّ طالب على حدة.</p>
+<p dir="rtl" lang="ar" ><strong>جدول ٣. توزيع الشُّعب بحسب المعلّمة وطريقة التدريس</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="٩٫١ توزيع الشُّعب وأدوار التنفيذ"><table class="wide" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>المعلّمة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الواقع الافتراضي الغامر</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>التدريس الصفي بالمحسوسات</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>المجموع</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>سائدة</strong></p></td><td><p dir="rtl" lang="ar" >الشعبة ب (٢٥ طالبًا)</p></td><td><p dir="rtl" lang="ar" >الشعبة أ (٢٧ طالبًا)</p></td><td><p dir="rtl" lang="ar" >٥٢</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>هنادي</strong></p></td><td><p dir="rtl" lang="ar" >الشعبة د (٢٧ طالبًا)</p></td><td><p dir="rtl" lang="ar" >الشعبة ج (٢٦ طالبًا)</p></td><td><p dir="rtl" lang="ar" >٥٣</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>المجموع</strong></p></td><td><p dir="rtl" lang="ar" >شعبتان (٥٢ طالبًا)</p></td><td><p dir="rtl" lang="ar" >شعبتان (٥٣ طالبًا)</p></td><td><p dir="rtl" lang="ar" >١٠٥</p></td></tr></tbody></table></div>
+<p dir="rtl" lang="ar" >تتولّى معلّمتا الرياضيات التدريس، ويتولّى الباحث الدعم التقني وتوثيق التنفيذ. يبيّن الجدول أعداد الطلبة المتاحين. ويُحدَّد العدد الفعلي في ضوء الموافقات والمشاركة والغياب والانسحاب. ويُسجّل الباحث زمن الانتظار والأعطال وما تلقّاه الطالب من نشاط بديل أو تعويض، ويفصل المساعدة في تشغيل الجهاز عن التلميح الرياضي.</p>
+<h3 dir="rtl" lang="ar" id="section-21" tabindex="-1"><strong>٩٫٢ تكافؤ فرص التعلّم</strong></h3>
+<p dir="rtl" lang="ar" >يحدّد دليل كل لقاء هدفًا رياضيًا ومهمّة مشتركة وأسئلة متابعة ووقتًا للممارسة الفردية. فعند بناء مجسّم من طبقتين، يتوقّع الطالب في المجموعتين عدد المكعّبات، ويبني طبقة، ثم يحدّد عدد النسخ اللازمة لإكمال المجسّم ويشرح طريقته. يستخدم أحدهما مكعّبات افتراضية والآخر مكعّبات محسوسة. ويُطلب من كليهما تمثيل الحل على الورق بعد إبعاد النموذج.</p>
+<p dir="rtl" lang="ar" >عند العمل بالتناوب، تُنظّم مهمّة الانتظار بحيث لا تمنح فوجًا تدريبًا رياضيًا إضافيًا. وتراجع المعلّمتان مع الباحث زمن الممارسة وفرص المحاولة وتوقيت التلميحات، وتُسجّل الفروق التي تعذّر تداركها. ويُفصل التدريب على تشغيل النظارة عن تعلّم المحتوى عند حساب الزمن الفعلي.</p>
+<h3 dir="rtl" lang="ar" id="section-22" tabindex="-1"><strong>٩٫٣ ما سبق القياس الأول في الشعبة «ب»</strong></h3>
+<p dir="rtl" lang="ar" >قسّم الباحث طلبة السابع «ب» البالغ عددهم ٢٥ طالبًا إلى فوجين. ضمّ الأول ١٣ طالبًا والثاني ١٢ طالبًا، وعقد الباحث لقاءين لكلّ فوج. وشاهد الطلبة <a href="https://youtu.be/NKXB1m6eASM?si=UBvan6Tru9cybe3o">فيديو تعريفيًا بتطبيق «مُجسَّم»</a> على يوتيوب، وتدرّبوا على الدخول إلى التطبيق من النظارة واستخدام وحدتَي التحكّم. وينتمي الفوجان إلى المجموعة التجريبية.</p>
+<p dir="rtl" lang="ar" >وصل معظم الطلبة إلى شاشة «سجّل توقّعك قبل البدء». وبدأ بعض الطلبة بناء المجسّمات أو شاهدوا الحلّ. حتى تاريخ التوثيق، لم يُجرَ الاختبار القبلي للشعبة، ولا تتوافر أعداد دقيقة لمن بدأ البناء أو شاهد الحلّ. وتختلف دلالة الوصول إلى الشاشة عن دلالة تنفيذ المهمّة أو معرفة جوابها.</p>
+<p dir="rtl" lang="ar" ><strong>جدول ٤. توثيق الخبرة السابقة للقياس بحسب رمز الطالب</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="٩٫٣ ما سبق القياس الأول في الشعبة «ب»"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>نوع الخبرة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>ما يُسجّل لكلّ طالب</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>دلالته عند تفسير القياس</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>استخدام الجهاز</strong></p></td><td><p dir="rtl" lang="ar" >دخول التطبيق واستخدام وحدتَي التحكّم.</p></td><td><p dir="rtl" lang="ar" >يُفصل وقت التمرّن على الجهاز عن وقت التعامل مع المسألة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>التوقّع</strong></p></td><td><p dir="rtl" lang="ar" >بلوغ الشاشة، ثم تسجيل توقّع إن حدث.</p></td><td><p dir="rtl" lang="ar" >لا يعني ظهور السؤال أنّ الطالب أجاب عنه أو عرف الحلّ.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>البناء والحلّ</strong></p></td><td><p dir="rtl" lang="ar" >بدء البناء، ومشاهدة الحلّ، كلّ منهما على حدة.</p></td><td><p dir="rtl" lang="ar" >يُسجَّل نوع المهمّة والمساعدة، وتُميّز المشاهدة من المحاولة الذاتية.</p></td></tr></tbody></table></div>
+<h3 dir="rtl" lang="ar" id="section-23" tabindex="-1"><strong>كيف يُستكمل القياس؟</strong></h3>
+<p dir="rtl" lang="ar" >تُعلّق أنشطة المحتوى الجديدة إلى حين إجراء قياس أوّلي موحّد للشُّعب الأربع. ويُراجع الباحث مع المعلّمتين ما سبق القياس في كلّ شعبة، مستعينًا بسجلّ الحضور وما يتوافر من سجلّات التطبيق. ويُسجّل لكلّ خبرة ما إذا حدثت أو لم تحدث أو تعذّر التحقّق منها.</p>
+<p dir="rtl" lang="ar" >تصف الدرجة الأوّلية ما يعرفه الطالب في ذلك الوقت. ففي «ب» قد تشمل الدرجة تعلّمًا من اللقاءين، ولذلك لا تُستخدم لضبط الفروق بين المجموعتين كأنها سبقت البرنامج. وتبقى الشعبة في مجموعتها الأصلية، ويُوثَّق ما تلقّته من أنشطة قبل تحديد ما بقي من كلّ مهمّة.</p>
+<h3 dir="rtl" lang="ar" id="section-24" tabindex="-1"><strong>٩٫٤ مواقيت القياس ومحتواه</strong></h3>
+<p dir="rtl" lang="ar" >تُطبَّق الاختبارات البحثية فرديًا خارج التطبيق بتعليمات موحّدة. ويُربط كلّ بند بهدف ومؤشّر للفهم من المستويات الخمسة. وتُراجع مواصفات الأدوات الأولية (زاهدة، ٢٠٢٦ب) للتأكد من أن الدرجة تعبّر عن معنى الحجم أو تفسيره أو تطبيقه.</p>
+<p dir="rtl" lang="ar" ><strong>جدول ٥. خطة قياس الفهم المفاهيمي للحجم والاحتفاظ به</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="٩٫٤ مواقيت القياس ومحتواه"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>القياس</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>موعد التطبيق</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الغرض والمحتوى</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>الأوّلي</strong></p></td><td><p dir="rtl" lang="ar" >قبل استكمال التدريس في الشُّعب الأربع.</p></td><td><p dir="rtl" lang="ar" >وصف الفهم واستراتيجيات العدّ في ضوء الخبرات السابقة لكلّ شعبة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>البعدي</strong></p></td><td><p dir="rtl" lang="ar" >خلال يومين إلى ثلاثة أيام من انتهاء اللقاء السابع.</p></td><td><p dir="rtl" lang="ar" >تقدير الفهم في المستويات الخمسة بمهمّات تتطلّب الحلّ والتفسير.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>المؤجّل</strong></p></td><td><p dir="rtl" lang="ar" >بعد ٢١ يومًا من الاختبار البعدي لكلّ شعبة.</p></td><td><p dir="rtl" lang="ar" >تقدير بقاء الفهم بمهام مناظرة تتغيّر أعدادها أو سياقاتها مع ثبات المطلب المفاهيمي.</p></td></tr></tbody></table></div>
+<p dir="rtl" lang="ar" >يقتصر التحقّق في نهاية المستوى الثالث على تقويم تكويني. يمكن أن يرسم الطالب طبقة، ثم يفسّر مواضع المكعّبات المخفيّة. تستخدم المعلّمة إجابته لتوجيه التعلّم، وتبقى بطاقات الخروج وأوراق العمل وسجلّات التطبيق خارج درجات الاختبارات البحثية.</p>
+<p dir="rtl" lang="ar" >يُفحص تكافؤ الصور بالرجوع إلى المحتوى وعمق التفكير المطلوب ونتائج التجريب الاستطلاعي. ولا تكفي مساواة العلامة القصوى في صورتين لإثبات تكافئهما.</p>
+<p dir="rtl" lang="ar" >يُسجَّل تاريخ كلّ اختبار والفاصل الفعلي بين الاختبارين البعدي والمؤجّل. وتُوثَّق أيّ مراجعة أو مسألة واجب أو درس إضافي عن الحجم خلال الفاصل، حتى تُؤخذ فرص التعلّم اللاحقة في الاعتبار عند تفسير النتائج.</p>
+<h3 dir="rtl" lang="ar" id="section-25" tabindex="-1"><strong>من أيّ يوم يُحسب موعد الاختبار المؤجّل؟</strong></h3>
+<p dir="rtl" lang="ar" >تبدأ المدّة يوم إجراء الاختبار البعدي لكلّ شعبة. فإذا أدّت شعبة اختبارها البعدي يوم الثلاثاء، يحلّ موعد اختبارها المؤجّل يوم الثلاثاء بعد ثلاثة أسابيع. وإذا تغيّر الموعد، يُسجَّل الفاصل الفعلي بالأيام.</p>
+<h3 dir="rtl" lang="ar" id="section-26" tabindex="-1"><strong>٩٫٥ المقابلات المصغّرة وتفسير الأخطاء</strong></h3>
+<p dir="rtl" lang="ar" >تساعد ملاحظة ما يفعله الطالب وما يقوله في أثناء العمل الهندسي على فهم طريقة استدلاله، كما يظهر في تحليل التفاعل الرياضي في بيئة غامرة لدى دوغرتي وزملائها <bdi dir="ltr" lang="en">(Daughrity et al., 2025)</bdi>. وتُختار عيّنة قصدية من المجموعتين تضمّ طلبة قدّموا إجابات صحيحة بتبريرات مختلفة، وآخرين ظهرت في حلولهم أخطاء متكرّرة.</p>
+<p dir="rtl" lang="ar" >تُجرى المقابلات بعد القياس المؤجّل حتى لا تتحوّل أسئلة المتابعة إلى تدريب إضافي لبعض الطلبة قبل قياس الاحتفاظ. يبدأ المحاوِر بطلب شرح الحل، ثم يستوضح خطوة محدّدة دون تقديم الإجابة. ويُميّز ما يقوله الطالب في المقابلة عمّا أثبته في ورقته يوم الاختبار.</p>
+<p dir="rtl" lang="ar" ><strong>جدول ٦. أمثلة توضيحية لأسئلة المتابعة</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="٩٫٥ المقابلات المصغّرة وتفسير الأخطاء"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>استجابة محتملة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>سؤال المحاوِر</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>ما يُفحص في التفسير</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>كتب ١٢ سم³ بعد ضرب الأبعاد.</strong></p></td><td><p dir="rtl" lang="ar" >ماذا يمثّل كلّ عدد ضربته؟ هل يمكنك أن ترسم ما تقصده؟</p></td><td><p dir="rtl" lang="ar" >ربط العوامل بعدد الوحدات في الصف والصفوف والطبقات.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>حسب المكعّب نفسه عند النظر من جهتين.</strong></p></td><td><p dir="rtl" lang="ar" >أرني من أين بدأت العدّ، ثم تتبّع بإصبعك ما عددته.</p></td><td><p dir="rtl" lang="ar" >تمييز المكعّب من أوجهه وتجنّب عدّه مرّتين.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>كتب ٩ سم² لحجم مكعّب طول حرفه ٣ سم.</strong></p></td><td><p dir="rtl" lang="ar" >أيّ جزء من المجسّم يقيسه العدد ٩ في حلّك؟</p></td><td><p dir="rtl" lang="ar" >التمييز بين مساحة الوجه وحجم الجسم، وفهم الوحدة.</p></td></tr></tbody></table></div>
+<h3 dir="rtl" lang="ar" id="section-27" tabindex="-1"><strong>كيف يفسّر الطالب ثبات الحجم عند تغيير القاعدة؟</strong></h3>
+<p dir="rtl" lang="ar" >يعيد طالب ترتيب ٢٤ مكعّبًا، فتتّسع الطبقة الواحدة لاثني عشر مكعّبًا بعد أن كانت تتّسع لثمانية. إذا أجاب بأنّه يحتاج إلى طبقتين، يُسأل «كيف تبيّن برسمك أن المكعّبات الأربعة والعشرين استُعملت كلّها؟».</p>
+<p dir="rtl" lang="ar" >يُلاحظ المحاوِر ما إذا كان الطالب يرسم طبقتين كاملتين ويشرح كيف عوّض اتّساع القاعدة انخفاض عدد الطبقات. ويسجّل إن كان التفسير قد ظهر تلقائيًا أم بعد سؤال المتابعة.</p>
+<h3 dir="rtl" lang="ar" id="section-28" tabindex="-1"><strong>٩٫٦ جودة القياس وضوابط التحليل</strong></h3>
+<p dir="rtl" lang="ar" >تُعرض الأدوات على محكّمين وتُجرَّب استطلاعيًا لفحص وضوح البنود وتقارب الصعوبة وثبات الدرجات. ويصحّح مقوّمان عيّنة من الإجابات كلٌّ على حدة وفق معايير مشتركة لفحص الاتفاق. وتُحلّل تفسيرات المقابلات بمقارنتها بالحلول المكتوبة، وتُراجع الحالات المخالفة للتفسير المبدئي دون إضافة درجات المقابلة إلى الاختبار.</p>
+<p dir="rtl" lang="ar" >تُعرض نتائج الشُّعب الأربع وفق تخصيصها الأصلي، ثم يُحسب الفرق بين شُعبتَي كلّ معلّمة في كلّ توقيت، ويُعرض متوسط الفرقين بوزن متساوٍ. وتُفحص نسبة الغياب في كلّ شعبة وتُسجّل الدرجة الغائبة كبيان مفقود. ويقتصر وصف التغيّر الفردي على من أدّوا الاختبارين في المهام المتناظرة.</p>
+<p dir="rtl" lang="ar" >تقتصر المقارنة على زوجين من الشُّعب، فتضعف دقّة الاستدلال الإحصائي. لذلك تُعرض الفروق وأحجام الأثر، وتُرفق فواصل الثقة حيث يسمح التصميم، ولا يُعامل الطلبة باعتبارهم وحدات تخصيص مستقلّة. وإذا تأكّد أنّ شعبتَي «د» و«ج» لم تتلقّيا محتوى البرنامج قبل القياس، يُعرض الفرق بينهما وصفيًا لفحص اتساق النمط مع المقارنة الكلّية. ولا يكفي هذا الزوج وحده لإثبات أثر سببي.</p>
+<p dir="rtl" lang="ar" >تُستكمل الموافقات على المشاركة البحثية وتُحمى هوية الطلبة باستخدام الرموز، ويُتاح بديل تعليمي عند تعذّر استخدام النظارة.</p>
+<h3 dir="rtl" lang="ar" id="section-29" tabindex="-1"><strong>تفسير إجابتين لهما الناتج نفسه</strong></h3>
+<p dir="rtl" lang="ar" >في المثال التمهيدي، كتب الطالبان ١٢ سم³. يبيّن رسم الطبقتين أن الطالب ربط الأعداد ببنية المجسّم. أمّا من اكتفى بذكر الضرب، فقد يكون فهم العلاقة ولم يكتبها. يسجّل المصحّح الدليل المتاح في الورقة، ثم يستعين بالمقابلة لفهم ما أغفله الطالب في شرحه. وتبقى درجة الاختبار مبنيّة على الإجابة المكتوبة وحدها.</p>
+<h2 dir="rtl" lang="ar" id="section-30" tabindex="-1"><strong>١٠. خلاصة الفصل</strong></h2>
+<p dir="rtl" lang="ar" >تفحص الدراسة كيف يفسّر طلبة السابع ملء الحيّز بوحدات مكعّبة وما يبقى من فهمهم بعد ثلاثة أسابيع. ويراعي تفسير النتائج اختلاف ما تعرّضت له الشُّعب قبل القياس الأول. ويعرض الفصل الثاني الأسس النظرية لبناء مفهوم الحجم والتعلّم الغامر والاحتفاظ، والدراسات التي يستند إليها اختيار الأنشطة ومؤشّرات الفهم.</p>
+<h2 dir="rtl" lang="ar" id="section-31" tabindex="-1"><strong>المراجع</strong></h2>
+<h3 dir="rtl" lang="ar" id="section-32" tabindex="-1"><strong>الدراسات والمراجع النظرية</strong></h3>
+<p dir="ltr" lang="en" >Battista, M. T., &amp; Clements, D. H. (1996). Students’ understanding of three-dimensional rectangular arrays of cubes. Journal for Research in Mathematics Education, 27(3), 258–292. <a href="https://doi.org/10.2307/749365">https://doi.org/10.2307/749365</a></p>
+<p dir="ltr" lang="en" >Daughrity, L., Walkington, C., &amp; Sherard, M. (2025). From abstract to tangible: Leveraging virtual reality for playful math education. Education Sciences, 15(9), Article 1108. <a href="https://doi.org/10.3390/educsci15091108">https://doi.org/10.3390/educsci15091108</a></p>
+<p dir="ltr" lang="en" >Makransky, G., &amp; Petersen, G. B. (2021). The cognitive affective model of immersive learning (CAMIL): A theoretical research-based model of learning in immersive virtual reality. Educational Psychology Review, 33, 937–958. <a href="https://doi.org/10.1007/s10648-020-09586-2">https://doi.org/10.1007/s10648-020-09586-2</a></p>
+<p dir="ltr" lang="en" >Revina, S., Zulkardi, Darmawijoyo, &amp; van Galen, F. (2011). Spatial visualization tasks to support students’ spatial structuring in learning volume measurement. Journal on Mathematics Education, 2(2), 127–146. <a href="https://files.eric.ed.gov/fulltext/EJ1078539.pdf">https://files.eric.ed.gov/fulltext/EJ1078539.pdf</a></p>
+<p dir="ltr" lang="en" >Soderstrom, N. C., &amp; Bjork, R. A. (2015). Learning versus performance: An integrative review. Perspectives on Psychological Science, 10(2), 176–199. <a href="https://doi.org/10.1177/1745691615569000">https://doi.org/10.1177/1745691615569000</a></p>
+<h3 dir="rtl" lang="ar" id="section-33" tabindex="-1"><strong>وثائق الدراسة وموقعها</strong></h3>
+<p dir="rtl" lang="ar" >زاهدة، زهدي. (٢٠٢٦أ، ٩ نوفمبر). خطة تنفيذ سمينار الواقع الافتراضي للصفّين الخامس والسابع (الإصدار الرابع). وثيقة تخطيط غير منشورة، الكلية الإبراهيمية، القدس.</p>
+<p dir="rtl" lang="ar" >زاهدة، زهدي. (٢٠٢٦ب، ١٤ نوفمبر). جدول مواصفات أدوات القياس للصفّين الخامس والسابع (الإصدار المقترح ٠٫١). وثيقة إعداد أدوات غير منشورة.</p>
+<p dir="rtl" lang="ar" >زاهدة، زهدي. (٢٠٢٦ج). سمينار الحجوم في الواقع الافتراضي، مسارا التعلّم للصفّين الخامس والسابع. الكلية الإبراهيمية، القدس. تاريخ الاطّلاع ٦ ديسمبر ٢٠٢٦.</p>
+<p dir="ltr" lang="en" ><a href="https://zuhdizahdeh.github.io/geometryvr-seminar/">https://zuhdizahdeh.github.io/geometryvr-seminar/</a></p>
+<footer><a href="index.html#chapters">الفصول</a><a href="#top">أعلى الصفحة</a><a rel="next" href="chapter-2.html">الفصل التالي</a></footer></article></main>
+<script>
+const menu = document.querySelector('details'), small = matchMedia('(max-width:940px)');
+function sync(){ menu.open = !small.matches }
+sync();small.addEventListener('change',sync);
+menu.addEventListener('click',e=>{if(small.matches && e.target.closest('a')) menu.open=false});
+function select(){for(const a of menu.querySelectorAll('a')){if(a.hash===location.hash)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}}
+select();addEventListener('hashchange',select);
+</script></body></html>
