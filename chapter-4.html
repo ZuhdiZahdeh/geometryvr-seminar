@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الفصل الرابع | عرض النتائج وتحليلها | GeometryVR</title>
+<style>
+@font-face{font-family:Noto;src:url('arabic-regular.ttf') format('truetype');font-display:swap}
+@font-face{font-family:Noto;src:url('arabic-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7f3;color:#10293d;font:18px/2 Noto,Tahoma,Arial,sans-serif}
+a{color:#166f70;text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{color:#984312;text-decoration:underline}
+:focus-visible{outline:3px solid #ba511a;outline-offset:3px}
+.wrap{width:min(1160px,94%);margin:auto}
+.mast{background:white;border-bottom:1px solid #cddedd}
+.bar,footer{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;font-weight:700;font-size:15px}
+.bar{min-height:68px;padding-block:8px}
+.bar a,footer a,aside a{text-decoration:none}
+.brand{font:800 23px/1 Arial,sans-serif;letter-spacing:-1px;color:#10293d}
+.brand span{color:#bd5019}
+.pdf{margin-inline-start:auto;padding:5px 14px;background:#166f70;border-radius:8px;color:white}
+.pdf:hover{background:#10293d;color:white}
+main{display:grid;grid-template-columns:277px minmax(0,1fr);gap:22px;padding-block:24px;align-items:start}
+aside{position:sticky;top:15px;z-index:2}
+article,details{background:#fff;border:1px solid #d7e4e0;border-radius:14px;overflow-wrap:anywhere}
+details{font-size:15px;overflow:hidden}
+summary{background:#e2f3ef;padding:12px 16px;font-weight:700;color:#115858;cursor:pointer}
+summary:focus-visible{outline-offset:-4px}
+aside nav{max-height:calc(100dvh - 118px);padding:8px 14px 16px;overflow:auto;overscroll-behavior:contain}
+aside a{display:block;line-height:1.75;padding:8px 4px}
+aside a.major{color:#10293d;font-weight:700;margin-top:4px;border-top:1px solid #dce8e6;padding-top:12px}
+aside a.minor{padding-inline-start:14px;font-size:14px}
+aside a:hover,aside a[aria-current]{background:#f4f8f6;border-radius:4px}
+article{min-width:0;padding:clamp(22px,4vw,56px)}
+article p{margin:0 0 1em;white-space:pre-line}
+[lang=en],[lang=he]{font-family:Arial,sans-serif;line-height:1.65}
+article>p[lang=en]{font-size:17px}
+.cover{text-align:center;padding-bottom:22px}
+.cover p{margin:0}
+.cover .series,.cover .date{font-size:15px;color:#166f70}
+.cover .chapter{font-size:20px;margin-top:18px}
+h1{font-size:clamp(27px,3.3vw,40px);line-height:1.65;margin:0 0 18px}
+h1:after{content:"";width:54px;height:4px;border-radius:4px;background:#ff9759;display:block;margin:16px auto}
+.cover .topic{font-size:clamp(18px,2vw,22px);line-height:1.8}
+.cover .translation{font-size:16px;margin:12px auto;color:#405866;max-width:60ch}
+.cover .author{margin-top:22px}
+.cover .date{margin-top:10px}
+h2,h3{line-height:1.7;scroll-margin-top:1em}
+h2{border-top:1px solid #b9d5cf;padding-top:22px;color:#10293d;font-size:1.45em;margin:1.4em 0 .7em}
+h3{font-size:1.14em;color:#166f70;margin:1.25em 0 .5em}
+h2:target,h3:target{border-inline-start:4px solid #ff9759;padding-inline-start:12px}
+.caption{font-weight:bold;font-size:16px;margin:1.4em 0 .4em}
+.table{overflow-x:auto;margin-bottom:1.5em;border:1px solid #cddedd;border-radius:8px}
+.hint{display:none}
+table{border-collapse:collapse;min-width:560px;width:100%;font-size:16px;line-height:1.8}
+table.wide{min-width:680px}
+th,td{padding:11px 13px;border:1px solid #dce8e6;text-align:start;vertical-align:top}
+th{background:#166f70;color:white}
+tr:nth-child(even){background:#f4f8f6}
+td p,th p{margin:0}
+footer{margin-top:34px;padding-top:20px;border-top:1px solid #b9d5cf}
+.skip{position:fixed;top:-200px;background:white;padding:8px;z-index:3}
+.skip:focus{top:6px;right:8px}
+@media(max-width:940px){
+main{display:block;padding-top:10px}
+aside{top:0;margin-bottom:10px}
+aside nav{max-height:54dvh}
+summary{padding:8px 14px}
+h2,h3,#contents{scroll-margin-top:72px}
+}
+@media screen and (max-width:770px){
+.hint{display:block;color:#166f70;font-size:14px;margin-bottom:6px}
+}
+@media(max-width:590px){
+body{font-size:17px}
+article{padding:22px 16px}
+.brand{font-size:18px}
+.bar,footer{font-size:13px;gap:7px}
+.pdf{padding:5px 9px}
+.bar{min-height:56px}
+.cover .translation{font-size:15px}
+}
+@media print{
+body{background:white;font:12pt/1.7 Noto,Tahoma,Arial,sans-serif}
+.mast,aside,footer,.skip{display:none}
+main,.wrap,article{display:block;width:100%;border:none;margin:0;padding:0}
+.table{overflow:visible}
+table,table.wide{min-width:0;font-size:10pt}
+th{color:#10293d}
+tr{break-inside:avoid}
+h2,h3,.caption{break-after:avoid}
+}
+</style></head>
+<body id="top"><a class="skip" href="#contents">انتقل إلى نص الفصل</a>
+<header class="mast"><div class="wrap bar"><a class="brand" dir="ltr" href="index.html">Geometry<span>VR</span></a>
+<a href="index.html#chapters">فصول السمينار</a><a class="pdf" href="chapter-4-g7.pdf">نسخة PDF</a></div></header>
+<main class="wrap"><aside><details><summary>فهرس الفصل</summary><nav aria-label="فهرس الفصل"><a class="major" href="#section-1">٤٫١ المشاركة وما سبق القياس الأوّلي</a><a class="minor" href="#section-2">٤٫١٫١ من التسجيل إلى المتابعة</a><a class="minor" href="#section-3">٤٫١٫٢ ما تلقّاه طلبة «ب» قبل القياس</a><a class="major" href="#section-4">٤٫٢ جودة القياس وتكافؤ فرص التعلّم</a><a class="minor" href="#section-5">٤٫٢٫١ بناء الدرجة والتصحيح</a><a class="minor" href="#section-6">٤٫٢٫٢ زمن التعلّم والمساعدة</a><a class="major" href="#section-7">٤٫٣ السؤال الأول، الفهم بعد التدريس</a><a class="minor" href="#section-8">٤٫٣٫١ المقارنة داخل شعبتَي كلّ معلّمة</a><a class="major" href="#section-9">٤٫٤ السؤال الثاني، مستوى الفهم بعد ثلاثة أسابيع</a><a class="minor" href="#section-10">٤٫٤٫١ ما حدث بين الموعدين</a><a class="major" href="#section-11">٤٫٥ السؤال الثالث، التغيّر لدى الطلبة أنفسهم</a><a class="minor" href="#section-12">٤٫٥٫١ متى يختلف سلّم المقارنة؟</a><a class="minor" href="#section-13">٤٫٥٫٢ الغياب والانقطاع</a><a class="major" href="#section-14">٤٫٦ السؤال الرابع، أنماط الفهم والأخطاء</a><a class="minor" href="#section-15">٤٫٦٫١ من الورقة إلى المقابلة</a><a class="major" href="#section-16">٤٫٧ قراءة الأدلة معًا وحدود الإجابة</a><a class="minor" href="#section-17">٤٫٧٫١ حدود اختبار الفرضيتين</a><a class="minor" href="#section-18">٤٫٧٫٢ ما يمكن تقريره حاليًا</a></nav></details></aside>
+<article id="contents"><header class="cover"><p dir="rtl" lang="ar" class="series"><strong>سمينار الرياضيات في التربية</strong></p>
+<p dir="rtl" lang="ar" class="chapter"><strong>الفصل الرابع</strong></p>
+<h1 dir="rtl" lang="ar" class="title"><strong>عرض النتائج وتحليلها</strong></h1>
+<p dir="rtl" lang="ar" class="topic"><strong>أثر توظيف الواقع الافتراضي الغامر
+في تنمية الفهم المفاهيمي للحجم والاحتفاظ به
+لدى طلبة الصف السابع الأساسي</strong></p>
+<p dir="ltr" lang="en" class="translation">The Effect of Using Immersive Virtual Reality on the Development and Retention of Conceptual Understanding of Volume among Seventh-Grade Students</p>
+<p dir="rtl" lang="he" class="translation">השפעת השימוש במציאות מדומה אימרסיבית על פיתוח ההבנה המושגית של נפח ושימורה
+בקרב תלמידי כיתה ז׳</p>
+<p dir="rtl" lang="ar" class="author"><strong>إعداد الباحث زهدي زاهدة</strong></p>
+<p dir="rtl" lang="ar" class="supervisor">إشراف الدكتورة إيناس العيسى</p>
+<p dir="rtl" lang="ar" class="school">الكلية الإبراهيمية، القدس</p>
+<p dir="rtl" lang="ar" class="date"><strong>مسوّدة بانتظار نتائج الدراسة، ١٨ كانون الأول ٢٠٢٦</strong></p>
+</header>
+<h2 dir="rtl" lang="ar" id="section-1" tabindex="-1"><strong>٤٫١ المشاركة وما سبق القياس الأوّلي</strong></h2>
+<p dir="rtl" lang="ar" >يعرض هذا الفصل ما أمكن توثيقه من سير التجربة حتى ١٨ كانون الأول ٢٠٢٦، ويخصّص لكلّ سؤال من أسئلة الدراسة موضعًا لعرض أدلّته. لم يُجرَ القياس الأوّلي للسابع «ب» حتى هذا التاريخ. لذلك تقتصر الأعداد المثبتة هنا على التسجيل وتنظيم اللقاءات التمهيدية. لا تتوافر بعد نتائج تسمح بالمفاضلة بين طريقتَي التدريس.</p>
+<h3 dir="rtl" lang="ar" id="section-2" tabindex="-1"><strong>٤٫١٫١ من التسجيل إلى المتابعة</strong></h3>
+<p dir="rtl" lang="ar" >يبلغ عدد المسجّلين في الشُّعب الأربع ١٠٥ طلبة، منهم ٥٢ في شعبتَي الواقع الافتراضي الغامر و٥٣ في شعبتَي النماذج المحسوسة. يحدّد سجلّ الموافقات والحضور عدد المشمولين في الدراسة، ويحدّد فحص الأوراق عدد الدرجات الصالحة لكلّ تحليل.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ١. المسجّلون وعدد المشاركين في كلّ مرحلة</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ١. المسجّلون وعدد المشاركين في كلّ مرحلة"><table class="wide" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>الشعبة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>التدريس</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>المسجّلون</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الموافقات</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الأوّلي</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>البعدي</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>المؤجّل</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الموعدان</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>أ</strong></p></td><td><p dir="rtl" lang="ar" >محسوسات</p></td><td><p dir="rtl" lang="ar" >٢٧</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>ب</strong></p></td><td><p dir="rtl" lang="ar" >واقع غامر</p></td><td><p dir="rtl" lang="ar" >٢٥</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>ج</strong></p></td><td><p dir="rtl" lang="ar" >محسوسات</p></td><td><p dir="rtl" lang="ar" >٢٦</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>د</strong></p></td><td><p dir="rtl" lang="ar" >واقع غامر</p></td><td><p dir="rtl" lang="ar" >٢٧</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>المجموع</strong></p></td><td><p dir="rtl" lang="ar" >الطريقتان</p></td><td><p dir="rtl" lang="ar" >١٠٥</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr></tbody></table></div>
+<p dir="rtl" lang="ar" >تدلّ الشرطة في جداول هذا الفصل على قيمة لم تتوافر بعد. يشير عمود «الموعدان» إلى الطلبة الذين أمكن مطابقة درجتَيهم البعدية والمؤجّلة. وعند اكتمال السجلّ يُفصل من غاب عن الجلسة عمّن حضر وتعذّر إتمام ورقته، ويُذكر عدد من استُبعدوا من العيّنة الأساسية لمشاركتهم في التجريب الاستطلاعي.</p>
+<h3 dir="rtl" lang="ar" id="section-3" tabindex="-1"><strong>٤٫١٫٢ ما تلقّاه طلبة «ب» قبل القياس</strong></h3>
+<p dir="rtl" lang="ar" >انتظم طلبة «ب» في فوجين ضمّا ١٣ و١٢ طالبًا، وخُصّص لكلّ فوج لقاءان. شاهد الطلبة فيديو تعريفيًا وتدرّبوا على الدخول إلى «مُجسَّم» باستخدام النظّارة ووحدتَي التحكّم. وصل معظمهم إلى شاشة «سجّل توقّعك قبل البدء»، وبدأ بعضهم البناء أو شاهدوا الحلّ. لا يتوافر إحصاء فردي مؤكّد لهذه الخطوات بعد.</p>
+<p dir="rtl" lang="ar" >يبقى الفوجان ضمن شعبة واحدة. يُوثَّق لكلّ طالب ما تأكّد حدوثه وما تأكّد عدم حدوثه وما تعذّر التحقّق منه في الشُّعب الأربع. ويُميَّز الوصول إلى شاشة التوقّع من تثبيت إجابة، ومشاهدة الحلّ من محاولة مستقلة تسبق عرضه.</p>
+<h2 dir="rtl" lang="ar" id="section-4" tabindex="-1"><strong>٤٫٢ جودة القياس وتكافؤ فرص التعلّم</strong></h2>
+<p dir="rtl" lang="ar" >يحمل الاختبار الورقي دليلًا على قدرة الطالب على تفسير الحجم خارج بيئة البناء. ومن ثمّ تبدأ قراءة الدرجات بفحص ما طلبته الورقة، وما أتيح للطالب خلال الدرس، ومدى اتفاق المصحّحين على الشواهد المكتوبة.</p>
+<h3 dir="rtl" lang="ar" id="section-5" tabindex="-1"><strong>٤٫٢٫١ بناء الدرجة والتصحيح</strong></h3>
+<p dir="rtl" lang="ar" >وفق جدول المواصفات المقترح في الفصل الثالث، تقيس الأسئلة من الخامس إلى الثاني عشر فهم الحجم من ٢٨ علامة. وتصف الأسئلة الأربعة الأولى معرفة الخصائص من ١٢ علامة مستقلة. تخضع الأوزان والمدة المقترحة، وهي ٤٥ دقيقة لكلّ صورة، للتحكيم والتجريب قبل اعتماد الأداة.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ٢. الشواهد المطلوبة لتفسير الدرجات</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ٢. الشواهد المطلوبة لتفسير الدرجات"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>مجال الفحص</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>ما يُستخرج من السجلّ</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>أثره في قراءة النتيجة</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>محتوى البنود</strong></p></td><td><p dir="rtl" lang="ar" >التعديلات التي أعقبت التحكيم والتجريب، وسبب كلّ تعديل.</p></td><td><p dir="rtl" lang="ar" >تحديد المفهوم الذي استدعى الحلّ وصعوبة فهم الرسم أو اللغة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>تناظر الصور</strong></p></td><td><p dir="rtl" lang="ar" >مطلب كلّ بند ونظيره، والزمن ونسبة الترك ودرجة البند قياسًا إلى سقفها.</p></td><td><p dir="rtl" lang="ar" >تعيين المهامّ التي تقبل مقارنة مباشرة عبر الموعدين.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>اتفاق المصحّحين</strong></p></td><td><p dir="rtl" lang="ar" >عدد الأوراق مزدوجة التصحيح، والاتفاق في أجزاء البند قبل حسم الخلاف.</p></td><td><p dir="rtl" lang="ar" >تحديد البنود التي استدعت مراجعة المفتاح أو إعادة التصحيح.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>الدرجة الكلّية</strong></p></td><td><p dir="rtl" lang="ar" >معامل الاتفاق المطلق وفاصل ثقته حين تسمح البيانات، واتساق كلّ صورة على حدة.</p></td><td><p dir="rtl" lang="ar" >تقدير دقّة الدرجة في حدود عدد البنود وتنوّع مطالبها.</p></td></tr></tbody></table></div>
+<h3 dir="rtl" lang="ar" id="section-6" tabindex="-1"><strong>٤٫٢٫٢ زمن التعلّم والمساعدة</strong></h3>
+<p dir="rtl" lang="ar" >تخصّص الخطة سبعة لقاءات من ٤٥ دقيقة. تُعرض الدقائق الفعلية للبناء والشرح والتفسير في كلّ شعبة، بما فيها أيّ نشاط رياضي موثّق سبق القياس. ويُعرض التدريب التقني والانتظار وتعطّل الأجهزة على حدة. من المهم معرفة إن كان الطالب قد فسّر بناءه قبل ظهور الحلّ أو بعده.</p>
+<p dir="rtl" lang="ar" >تصف درجة القياس الأوّلي فهم الطالب في يوم الاختبار. وقد تعكس لدى بعض طلبة «ب» خبرة سابقة بالبناء، ولذلك لا تُستخدم بوصفها قياسًا سابقًا لكلّ تعلّم لضبط فروق الطريقتين. يُرفق بوصف كلّ شعبة عدد الدرجات ومتوسطها وانحرافها المعياري ومداها ومقدار النقص في توثيق الخبرات السابقة.</p>
+<h2 dir="rtl" lang="ar" id="section-7" tabindex="-1"><strong>٤٫٣ السؤال الأول، الفهم بعد التدريس</strong></h2>
+<p dir="rtl" lang="ar" >ما أثر طريقة التدريس في تنمية الفهم المفاهيمي للحجم لدى طلبة الصف السابع الأساسي في الاختبار البعدي؟</p>
+<p dir="rtl" lang="ar" >يُعقد اختبار مستقلّ بعد اللقاء السابع بيومين إلى ثلاثة أيام لكلّ شعبة. تُعرض الدرجات البعدية الصالحة، بما فيها درجات من غابوا لاحقًا عن الاختبار المؤجّل.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ٣. توزيع درجات فهم الحجم بعد التدريس على السلّم المقترح من ٢٨</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ٣. توزيع درجات فهم الحجم بعد التدريس على السلّم المقترح من ٢٨"><table class="wide" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>الشعبة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الطريقة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>العدد</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>المتوسط</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الانحراف المعياري</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>المدى</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>أ</strong></p></td><td><p dir="rtl" lang="ar" >محسوسات</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>ب</strong></p></td><td><p dir="rtl" lang="ar" >واقع غامر</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>ج</strong></p></td><td><p dir="rtl" lang="ar" >محسوسات</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>د</strong></p></td><td><p dir="rtl" lang="ar" >واقع غامر</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>ب ود</strong></p></td><td><p dir="rtl" lang="ar" >واقع غامر</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>أ وج</strong></p></td><td><p dir="rtl" lang="ar" >محسوسات</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr></tbody></table></div>
+<h3 dir="rtl" lang="ar" id="section-8" tabindex="-1"><strong>٤٫٣٫١ المقارنة داخل شعبتَي كلّ معلّمة</strong></h3>
+<p dir="rtl" lang="ar" >يعبّر الفرق الموجب عن ارتفاع متوسط شعبة الواقع الغامر لدى المعلّمة المعنيّة، والسالب عن ارتفاع متوسط شعبة المحسوسات. تُقاس الفروق بعلامات الفهم.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ٤. تقدير الفرق البعدي بين الطريقتين</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ٤. تقدير الفرق البعدي بين الطريقتين"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>نطاق المقارنة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>طريقة الحساب</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الفرق بالعلامات</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>شعبتا سائدة</strong></p></td><td><p dir="rtl" lang="ar" >متوسط «ب» مطروحًا منه متوسط «أ»</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>شعبتا هنادي</strong></p></td><td><p dir="rtl" lang="ar" >متوسط «د» مطروحًا منه متوسط «ج»</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>التقدير الرئيس</strong></p></td><td><p dir="rtl" lang="ar" >مجموع فرقَي المعلّمتين مقسومًا على اثنين</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr></tbody></table></div>
+<p dir="rtl" lang="ar" >يحصل كلّ زوج من الشُّعب على الوزن نفسه. أما سطرا الطريقتين في جدول ٣ فيصفان جميع أصحاب الدرجات المتاحة، وقد يتأثران باختلاف أعداد المشاركين. وعند تعذّر حساب متوسط شعبة كاملة، يُعرض الفرق المتاح وحده ويُذكر سبب تعذّر تقدير متوسط الفرقين.</p>
+<p dir="rtl" lang="ar" >تُقرأ الفرضية الأولى في ضوء فرقَي المعلّمتين وظروف التنفيذ والخبرات السابقة لكلّ زوج.</p>
+<h2 dir="rtl" lang="ar" id="section-9" tabindex="-1"><strong>٤٫٤ السؤال الثاني، مستوى الفهم بعد ثلاثة أسابيع</strong></h2>
+<p dir="rtl" lang="ar" >ما أثر طريقة التدريس في الاحتفاظ بالفهم المفاهيمي للحجم بعد ثلاثة أسابيع من الاختبار البعدي؟</p>
+<p dir="rtl" lang="ar" >يُستدلّ على الاحتفاظ من درجة الفهم في الصورة المؤجّلة. يحدّد موعد كلّ شعبة بعد ٢١ يومًا من اختبارها البعدي، ويُسجّل عدد الأيام الفعلي لكلّ طالب.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ٥. درجات الفهم المؤجّل وتوقيت المتابعة</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ٥. درجات الفهم المؤجّل وتوقيت المتابعة"><table class="wide" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>الشعبة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الطريقة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>العدد</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>المتوسط</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الانحراف المعياري</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الفاصل بالأيام</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>أ</strong></p></td><td><p dir="rtl" lang="ar" >محسوسات</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>ب</strong></p></td><td><p dir="rtl" lang="ar" >واقع غامر</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>ج</strong></p></td><td><p dir="rtl" lang="ar" >محسوسات</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>د</strong></p></td><td><p dir="rtl" lang="ar" >واقع غامر</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>ب ود</strong></p></td><td><p dir="rtl" lang="ar" >واقع غامر</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>أ وج</strong></p></td><td><p dir="rtl" lang="ar" >محسوسات</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr></tbody></table></div>
+<p dir="rtl" lang="ar" >يُعرض مدى الفاصل لمن عُرف تاريخا اختبارَيه. وتُحتسب الدرجة المؤجّلة الصالحة لمن غاب عن البعدي، مع ذكر عدد من تعذّر حساب فاصلهم الفردي.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ٦. فرق مستوى الاحتفاظ ومدى تأثّره بتوقيت التطبيق</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ٦. فرق مستوى الاحتفاظ ومدى تأثّره بتوقيت التطبيق"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>المقارنة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>جميع الدرجات المؤجّلة المتاحة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>من التزموا بالموعد المحدّد</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>«ب» مقابل «أ»</strong></p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>«د» مقابل «ج»</strong></p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>متوسط الفرقين</strong></p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr></tbody></table></div>
+<h3 dir="rtl" lang="ar" id="section-10" tabindex="-1"><strong>٤٫٤٫١ ما حدث بين الموعدين</strong></h3>
+<p dir="rtl" lang="ar" >يُوثَّق أيّ درس إضافي أو مراجعة أو اطّلاع على حلّ خلال الأسابيع الثلاثة بحسب مصدر المعلومة. يُقرَن كلّ فرق بعدد من دخلوا في حسابه، وتُذكر الحالات التي تغيّر إدراجها عند فحص الالتزام بالموعد. إذا تغيّر اتجاه الفرق، تُعرض المقارنتان مع ظروف كلّ منهما.</p>
+<p dir="rtl" lang="ar" >تتناول الفرضية الثانية مستوى الفهم المؤجّل. وقد يبقى متوسط الشعبة مرتفعًا مع تراجعه عن مستواه البعدي.</p>
+<h2 dir="rtl" lang="ar" id="section-11" tabindex="-1"><strong>٤٫٥ السؤال الثالث، التغيّر لدى الطلبة أنفسهم</strong></h2>
+<p dir="rtl" lang="ar" >كيف يتغيّر مستوى الفهم المفاهيمي للحجم بين الاختبارين البعدي والمؤجّل في كلّ مجموعة؟</p>
+<p dir="rtl" lang="ar" >تُطابق الورقتان برمز الطالب وشعبته وموعد القياس. تُطرح درجته البعدية من المؤجّلة في المهامّ المتناظرة. تدلّ القيمة السالبة على انخفاض، والصفر على ثبات الدرجة، والموجبة على ارتفاع.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ٧. التغيّر في فهم الحجم لدى أصحاب الدرجتين</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ٧. التغيّر في فهم الحجم لدى أصحاب الدرجتين"><table class="wide" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>الشعبة أو الطريقة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>عدد الأزواج</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>البعدي للمتابَعين</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>المؤجّل للمتابَعين</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>متوسط التغيّر</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>انحراف التغيّر المعياري</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>أ</strong></p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>ب</strong></p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>ج</strong></p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>د</strong></p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>واقع غامر</strong></p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>محسوسات</strong></p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td><td><p dir="rtl" lang="ar" >—</p></td></tr></tbody></table></div>
+<p dir="rtl" lang="ar" >يجب أن يساوي متوسط الفروق الفردية الفرق بين المتوسطين للأشخاص أنفسهم قبل التقريب. ويُذكر مع كلّ مجموعة عدد من ارتفعت درجاتهم أو ثبتت أو انخفضت. يوضّح ذلك ما إذا كان متوسط قريب من الصفر يخفي تغيّرات متعاكسة.</p>
+<h3 dir="rtl" lang="ar" id="section-12" tabindex="-1"><strong>٤٫٥٫١ متى يختلف سلّم المقارنة؟</strong></h3>
+<p dir="rtl" lang="ar" >يختلف عدّ مكعّبات طبقة كاملة عن استنتاج ارتفاع مجهول. إذا تغيّر المطلب، يُفحص البند الجديد ضمن نقل التعلّم. ويقتصر حساب التغيّر على أجزاء مشتركة تُذكر أرقامها وعلامتها القصوى في الموعدين.</p>
+<h3 dir="rtl" lang="ar" id="section-13" tabindex="-1"><strong>٤٫٥٫٢ الغياب والانقطاع</strong></h3>
+<p dir="rtl" lang="ar" >يُحصى من حضروا موعدًا واحدًا في كلّ شعبة وتُذكر أسباب الفقد حين تُعرف. وتُقارن الدرجات الأوّلية المتاحة لمن استكملوا المتابعة ومن غابوا عنها لفحص حدود تعميم التغيّر على الشعبة.</p>
+<p dir="rtl" lang="ar" >تُحفظ الدرجة الصالحة لتحليل موعدها. يبقى غياب الجلسة مفقودًا، ويُطبّق مفتاح التصحيح على البند المتاح الذي تركه الطالب في جلسة مكتملة. أمّا انقطاع الجلسة قسرًا فيُوثّق مع ما أمكن استكماله.</p>
+<h2 dir="rtl" lang="ar" id="section-14" tabindex="-1"><strong>٤٫٦ السؤال الرابع، أنماط الفهم والأخطاء</strong></h2>
+<p dir="rtl" lang="ar" >ما أنماط الفهم والأخطاء المفاهيمية التي تكشفها إجابات الطلبة ورسوماتهم وتفسيراتهم في كلّ طريقة؟</p>
+<p dir="rtl" lang="ar" >تُقرأ الإجابة المكتوبة مع رسم الطالب قبل الرجوع إلى المقابلة. قد يقود الناتج نفسه إلى تفسيرين مختلفين إذا دلّ رسم على اكتمال طبقات المجسّم، واقتصرت ورقة أخرى على كتابة حاصل ضرب. يصف جدول ٨ قواعد التمييز المأخوذة من الفصل الثالث، وتبقى تكرارات الأنماط رهنًا بترميز الشواهد الفعلية.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ٨. القرائن التي تبرّر إسناد نمط إلى إجابة</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ٨. القرائن التي تبرّر إسناد نمط إلى إجابة"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>النمط</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>القرينة المطلوبة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>ما قد يلتبس به</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>تنظيم بالطبقات</strong></p></td><td><p dir="rtl" lang="ar" >يحدّد وحدات طبقة كاملة ويبيّن كيف تملأ الطبقات الحيّز.</p></td><td><p dir="rtl" lang="ar" >قد يبقى التنظيم صحيحًا مع خطأ حسابي.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>تكرار العدّ</strong></p></td><td><p dir="rtl" lang="ar" >يتتبّع المكعّب نفسه من جهتين ويحسبه مرتين.</p></td><td><p dir="rtl" lang="ar" >زيادة الناتج وحدها لا تحدّد موضع التكرار.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>إغفال المخفيّ</strong></p></td><td><p dir="rtl" lang="ar" >يقتصر تمثيله على الظاهر مع وجود مواضع ممتلئة خلفه.</p></td><td><p dir="rtl" lang="ar" >قد يرسم طبقة واحدة ويشير كتابة إلى تكرارها.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>خلط المساحة بالحجم</strong></p></td><td><p dir="rtl" lang="ar" >يعدّ مربّعات سطح ويعتبرها جميع وحدات الحيّز.</p></td><td><p dir="rtl" lang="ar" >قد يكتب الوحدة خطأ مع تفسير سليم للبناء.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>دليل غير كافٍ</strong></p></td><td><p dir="rtl" lang="ar" >يرد الناتج أو القانون وحده دون شاهد على طريقة التفكير.</p></td><td><p dir="rtl" lang="ar" >يُترك الحكم مفتوحًا إلى حين توافر قرينة.</p></td></tr></tbody></table></div>
+<h3 dir="rtl" lang="ar" id="section-15" tabindex="-1"><strong>٤٫٦٫١ من الورقة إلى المقابلة</strong></h3>
+<p dir="rtl" lang="ar" >تُجرى المقابلات بعد انتهاء القياس المؤجّل للشُّعب الأربع. وتُختار حالات متنوّعة من الطريقتين تشمل إجابات تخالف النمط الأكثر شيوعًا. يوضّح الباحث سبب اختيار كلّ حالة، ويعرض عند السماح مقتطفًا مرمّزًا مع رقم البند والموعد ووصف الجزء الذي يشير إليه الطالب في رسمه.</p>
+<p dir="rtl" lang="ar" >إذا كرّر الطالب نمطًا في أكثر من بند، يُفرّق بين عدد الإجابات وعدد الطلبة. وعند السماح بأكثر من رمز للإجابة نفسها يُذكر ذلك صراحة. تُحسب نسب الإجابات القابلة للترميز من مقام معلوم، وتبقى مقابلات العيّنة القصدية وسيلة لتفسيرها.</p>
+<p dir="rtl" lang="ar" >إذا اختلف ما يقوله الطالب لاحقًا عمّا كتبه وقت الاختبار، يُعرض الشاهدان مع توقيت كلّ منهما. تُحفظ علامة الورقة كما تقرّرت وفق المفتاح، ويُناقش الاختلاف في الفصل الخامس.</p>
+<h2 dir="rtl" lang="ar" id="section-16" tabindex="-1"><strong>٤٫٧ قراءة الأدلة معًا وحدود الإجابة</strong></h2>
+<p dir="rtl" lang="ar" >يمكن أن تثبت درجة الفهم الكلّية لدى طالب بينما يتغيّر ما يستطيع تفسيره. تكشف مراجعة بنود الطبقات والوحدات واستنتاج البُعد المجهول ما إذا كان تحسّن جزء من الحلّ قد عوّض تراجع جزء آخر. لذلك يُقرن كلّ استنتاج عددي بوصف للمهمّة التي تقيسه وللشواهد التي قد تعارضه.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ٩. موضع كلّ دليل في الإجابة عن أسئلة الدراسة</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ٩. موضع كلّ دليل في الإجابة عن أسئلة الدراسة"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>محور السؤال</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الدليل الرئيس</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>ما يُراجَع قبل التفسير</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>الفهم البعدي</strong></p></td><td><p dir="rtl" lang="ar" >متوسط فرقَي المعلّمتين في جدول ٤ والفرقان منفصلين.</p></td><td><p dir="rtl" lang="ar" >الزمن الفعلي، والتعرّض السابق، وتوزيع الدرجات في كلّ شعبة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>الاحتفاظ</strong></p></td><td><p dir="rtl" lang="ar" >مستوى الفهم المؤجّل وفرق الطريقتين في الجدولين ٥ و٦.</p></td><td><p dir="rtl" lang="ar" >الفاصل بين الموعدين والمراجعة الإضافية وتفاوت الغياب.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>التغيّر</strong></p></td><td><p dir="rtl" lang="ar" >الفروق الفردية في جدول ٧ وتوزيع اتجاهاتها.</p></td><td><p dir="rtl" lang="ar" >تناظر البنود وتطابق أصحاب الدرجات في الموعدين.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>أنماط الفهم</strong></p></td><td><p dir="rtl" lang="ar" >حلول مرمّزة وفق جدول ٨ مع الرسوم والمقابلات.</p></td><td><p dir="rtl" lang="ar" >الأدلة المخالفة وتوقيت التفسير وحدود عيّنة المقابلات.</p></td></tr></tbody></table></div>
+<h3 dir="rtl" lang="ar" id="section-17" tabindex="-1"><strong>٤٫٧٫١ حدود اختبار الفرضيتين</strong></h3>
+<p dir="rtl" lang="ar" >الشعبة هي وحدة التخصيص. فإذا ثبت أن لكلّ معلّمة احتمالين متساويين مستقلّين لتوزيع شعبتَيها، أمكن حصر أربع حالات تخصيص. لكلّ فرق مُشاهد تخصيص معاكس يحمل القيمة المطلقة نفسها. لذلك لا تقلّ القيمة الاحتمالية الدقيقة ثنائية الطرف عن نصف في هذا الحصر، فلا يمكن بلوغ مستوى ٠٫٠٥. وتبقى مراجعة محضر القرعة شرطًا لتحديد الإجراء المنطبق.</p>
+<p dir="rtl" lang="ar" >يُعطى مقدار الفرق واتجاهه لدى كلّ معلّمة الأولوية في العرض. ويُذكر ما أمكن تقديره من عدم اليقين وأسباب تعذّر أيّ تقدير. إذا تعذّر توثيق السحب، تُعرض المقارنة بوصفها شبه تجريبية وفق الفصل الثالث.</p>
+<h3 dir="rtl" lang="ar" id="section-18" tabindex="-1"><strong>٤٫٧٫٢ ما يمكن تقريره حاليًا</strong></h3>
+<p dir="rtl" lang="ar" >تؤكّد سجلات التخطيط عدد الشُّعب والمسجّلين، ويصف التوثيق التمهيدي ما خاضه فوجا السابع «ب». أما مقدار الفهم بعد التدريس وبقاؤه واتجاه تغيّره وأنماط الخطأ الفعلية، فتظلّ أسئلة مفتوحة إلى حين اكتمال الأدلة ومراجعتها.</p>
+<footer><a rel="prev" href="chapter-3.html">الفصل السابق</a><a href="#top">أعلى الصفحة</a><a rel="next" href="chapter-5.html">الفصل التالي</a></footer></article></main>
+<script>
+const menu = document.querySelector('details'), small = matchMedia('(max-width:940px)');
+function sync(){ menu.open = !small.matches }
+sync();small.addEventListener('change',sync);
+menu.addEventListener('click',e=>{if(small.matches && e.target.closest('a')) menu.open=false});
+function select(){for(const a of menu.querySelectorAll('a')){if(a.hash===location.hash)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}}
+select();addEventListener('hashchange',select);
+</script></body></html>

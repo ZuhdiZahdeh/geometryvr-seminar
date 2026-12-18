@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الفصل الخامس | مناقشة النتائج والتوصيات | GeometryVR</title>
+<style>
+@font-face{font-family:Noto;src:url('arabic-regular.ttf') format('truetype');font-display:swap}
+@font-face{font-family:Noto;src:url('arabic-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7f3;color:#10293d;font:18px/2 Noto,Tahoma,Arial,sans-serif}
+a{color:#166f70;text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{color:#984312;text-decoration:underline}
+:focus-visible{outline:3px solid #ba511a;outline-offset:3px}
+.wrap{width:min(1160px,94%);margin:auto}
+.mast{background:white;border-bottom:1px solid #cddedd}
+.bar,footer{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;font-weight:700;font-size:15px}
+.bar{min-height:68px;padding-block:8px}
+.bar a,footer a,aside a{text-decoration:none}
+.brand{font:800 23px/1 Arial,sans-serif;letter-spacing:-1px;color:#10293d}
+.brand span{color:#bd5019}
+.pdf{margin-inline-start:auto;padding:5px 14px;background:#166f70;border-radius:8px;color:white}
+.pdf:hover{background:#10293d;color:white}
+main{display:grid;grid-template-columns:277px minmax(0,1fr);gap:22px;padding-block:24px;align-items:start}
+aside{position:sticky;top:15px;z-index:2}
+article,details{background:#fff;border:1px solid #d7e4e0;border-radius:14px;overflow-wrap:anywhere}
+details{font-size:15px;overflow:hidden}
+summary{background:#e2f3ef;padding:12px 16px;font-weight:700;color:#115858;cursor:pointer}
+summary:focus-visible{outline-offset:-4px}
+aside nav{max-height:calc(100dvh - 118px);padding:8px 14px 16px;overflow:auto;overscroll-behavior:contain}
+aside a{display:block;line-height:1.75;padding:8px 4px}
+aside a.major{color:#10293d;font-weight:700;margin-top:4px;border-top:1px solid #dce8e6;padding-top:12px}
+aside a.minor{padding-inline-start:14px;font-size:14px}
+aside a:hover,aside a[aria-current]{background:#f4f8f6;border-radius:4px}
+article{min-width:0;padding:clamp(22px,4vw,56px)}
+article p{margin:0 0 1em;white-space:pre-line}
+[lang=en],[lang=he]{font-family:Arial,sans-serif;line-height:1.65}
+article>p[lang=en]{font-size:17px}
+.cover{text-align:center;padding-bottom:22px}
+.cover p{margin:0}
+.cover .series,.cover .date{font-size:15px;color:#166f70}
+.cover .chapter{font-size:20px;margin-top:18px}
+h1{font-size:clamp(27px,3.3vw,40px);line-height:1.65;margin:0 0 18px}
+h1:after{content:"";width:54px;height:4px;border-radius:4px;background:#ff9759;display:block;margin:16px auto}
+.cover .topic{font-size:clamp(18px,2vw,22px);line-height:1.8}
+.cover .translation{font-size:16px;margin:12px auto;color:#405866;max-width:60ch}
+.cover .author{margin-top:22px}
+.cover .date{margin-top:10px}
+h2,h3{line-height:1.7;scroll-margin-top:1em}
+h2{border-top:1px solid #b9d5cf;padding-top:22px;color:#10293d;font-size:1.45em;margin:1.4em 0 .7em}
+h3{font-size:1.14em;color:#166f70;margin:1.25em 0 .5em}
+h2:target,h3:target{border-inline-start:4px solid #ff9759;padding-inline-start:12px}
+.caption{font-weight:bold;font-size:16px;margin:1.4em 0 .4em}
+.table{overflow-x:auto;margin-bottom:1.5em;border:1px solid #cddedd;border-radius:8px}
+.hint{display:none}
+table{border-collapse:collapse;min-width:560px;width:100%;font-size:16px;line-height:1.8}
+table.wide{min-width:680px}
+th,td{padding:11px 13px;border:1px solid #dce8e6;text-align:start;vertical-align:top}
+th{background:#166f70;color:white}
+tr:nth-child(even){background:#f4f8f6}
+td p,th p{margin:0}
+footer{margin-top:34px;padding-top:20px;border-top:1px solid #b9d5cf}
+.skip{position:fixed;top:-200px;background:white;padding:8px;z-index:3}
+.skip:focus{top:6px;right:8px}
+@media(max-width:940px){
+main{display:block;padding-top:10px}
+aside{top:0;margin-bottom:10px}
+aside nav{max-height:54dvh}
+summary{padding:8px 14px}
+h2,h3,#contents{scroll-margin-top:72px}
+}
+@media screen and (max-width:770px){
+.hint{display:block;color:#166f70;font-size:14px;margin-bottom:6px}
+}
+@media(max-width:590px){
+body{font-size:17px}
+article{padding:22px 16px}
+.brand{font-size:18px}
+.bar,footer{font-size:13px;gap:7px}
+.pdf{padding:5px 9px}
+.bar{min-height:56px}
+.cover .translation{font-size:15px}
+}
+@media print{
+body{background:white;font:12pt/1.7 Noto,Tahoma,Arial,sans-serif}
+.mast,aside,footer,.skip{display:none}
+main,.wrap,article{display:block;width:100%;border:none;margin:0;padding:0}
+.table{overflow:visible}
+table,table.wide{min-width:0;font-size:10pt}
+th{color:#10293d}
+tr{break-inside:avoid}
+h2,h3,.caption{break-after:avoid}
+}
+</style></head>
+<body id="top"><a class="skip" href="#contents">انتقل إلى نص الفصل</a>
+<header class="mast"><div class="wrap bar"><a class="brand" dir="ltr" href="index.html">Geometry<span>VR</span></a>
+<a href="index.html#chapters">فصول السمينار</a><a class="pdf" href="chapter-5-g7.pdf">نسخة PDF</a></div></header>
+<main class="wrap"><aside><details><summary>فهرس الفصل</summary><nav aria-label="فهرس الفصل"><a class="major" href="#section-1">٥٫١ من درجة الاختبار إلى تفسير الفهم</a><a class="minor" href="#section-2">٥٫١٫١ ما الذي تقارنه الدراسة؟</a><a class="major" href="#section-3">٥٫٢ مناقشة الفهم بعد التدريس</a><a class="minor" href="#section-4">٥٫٢٫١ كيف قد يفيد فصل الطبقات؟</a><a class="minor" href="#section-5">٥٫٢٫٢ الحضور والتحكّم في البيئة الغامرة</a><a class="major" href="#section-6">٥٫٣ مناقشة الاحتفاظ والتغيّر الفردي</a><a class="minor" href="#section-7">٥٫٣٫١ استعادة العلاقة بعد زوال المساعدة</a><a class="minor" href="#section-8">٥٫٣٫٢ حدود المقارنة الزمنية</a><a class="major" href="#section-9">٥٫٤ مناقشة استراتيجيات العدّ والأخطاء</a><a class="minor" href="#section-10">٥٫٤٫١ الربط بالدراسات السابقة</a><a class="minor" href="#section-11">٥٫٤٫٢ الحالات التي تخالف التفسير</a><a class="major" href="#section-12">٥٫٥ حدود الدراسة وقوّة الاستنتاج</a><a class="minor" href="#section-13">٥٫٥٫١ ما الذي تغيّره خبرة السابع «ب»؟</a><a class="minor" href="#section-14">٥٫٥٫٢ تفسير عدم اليقين</a><a class="major" href="#section-15">٥٫٦ توصيات مرتبطة بالأدلّة وآفاق البحث</a><a class="minor" href="#section-16">٥٫٦٫١ قرارات تدريسية مشروطة بما تكشفه الحلول</a><a class="minor" href="#section-17">٥٫٦٫٢ بحوث لاحقة</a><a class="minor" href="#section-18">٥٫٦٫٣ الخلاصة المؤقّتة</a></nav></details></aside>
+<article id="contents"><header class="cover"><p dir="rtl" lang="ar" class="series"><strong>سمينار الرياضيات في التربية</strong></p>
+<p dir="rtl" lang="ar" class="chapter"><strong>الفصل الخامس</strong></p>
+<h1 dir="rtl" lang="ar" class="title"><strong>مناقشة النتائج والتوصيات</strong></h1>
+<p dir="rtl" lang="ar" class="topic"><strong>أثر توظيف الواقع الافتراضي الغامر
+في تنمية الفهم المفاهيمي للحجم والاحتفاظ به
+لدى طلبة الصف السابع الأساسي</strong></p>
+<p dir="ltr" lang="en" class="translation">The Effect of Using Immersive Virtual Reality on the Development and Retention of Conceptual Understanding of Volume among Seventh-Grade Students</p>
+<p dir="rtl" lang="he" class="translation">השפעת השימוש במציאות מדומה אימרסיבית על פיתוח ההבנה המושגית של נפח ושימורה
+בקרב תלמידי כיתה ז׳</p>
+<p dir="rtl" lang="ar" class="author"><strong>إعداد الباحث زهدي زاهدة</strong></p>
+<p dir="rtl" lang="ar" class="supervisor">إشراف الدكتورة إيناس العيسى</p>
+<p dir="rtl" lang="ar" class="school">الكلية الإبراهيمية، القدس</p>
+<p dir="rtl" lang="ar" class="date"><strong>مسوّدة بانتظار نتائج الدراسة، ١٨ كانون الأول ٢٠٢٦</strong></p>
+</header>
+<h2 dir="rtl" lang="ar" id="section-1" tabindex="-1"><strong>٥٫١ من درجة الاختبار إلى تفسير الفهم</strong></h2>
+<p dir="rtl" lang="ar" >كيف نعرف أن الطالب يستطيع تصوّر طبقة مخفيّة بعدما تُرفع النظّارة أو تُجمع المكعّبات عن الطاولة؟ يوجّه هذا السؤال مناقشة أثر طريقة التدريس في فهم الحجم والاحتفاظ به. فإجابة الطالب عن مهمّة جديدة على الورق تكشف ما يستطيع إعادة بنائه بنفسه، بينما يوضّح سجلّ الدرس ما أتيح له من توجيه ومساعدة.</p>
+<p dir="rtl" lang="ar" >هذه مسوّدة تسبق اكتمال القياسات. تعرض احتمالات تفسيرية يمكن فحصها بأدلّة الفصل الرابع، وتبيّن متى تضعف كلّ قراءة وما يترتّب عليها في التدريس. لم تتحدّد بعد الطّريقة التي ارتبطت بمستوى أعلى من الفهم، ولا مقدار التغيّر خلال أسابيع المتابعة.</p>
+<h3 dir="rtl" lang="ar" id="section-2" tabindex="-1"><strong>٥٫١٫١ ما الذي تقارنه الدراسة؟</strong></h3>
+<p dir="rtl" lang="ar" >يتعامل طالب في «مُجسَّم» مع وحدات يستطيع وضعها وفصل طبقاتها، ويستطيع زميله في الصف إعادة ترتيب مكعّبات محسوسة وتفكيكها. يتاح لكليهما أن يتنبّأ بعدد الوحدات ويفحص توقّعه. أمّا السؤال الرياضي المشترك فهو كيف يستدلّ على ما يشغل الحيّز كلّه من بنية طبقة واحدة.</p>
+<p dir="rtl" lang="ar" >تختلف قيمة المساعدة بحسب توقيتها. فإذا فصل الطالب الطبقات بعد أن رسم ما يتوقّعه، أمكن تتبّع ما عدّله في رسمه. أمّا إذا شاهد ترتيب الوحدات أو العدد أولًا، فيبقى من الصعب معرفة ما استطاع استنتاجه دون إرشاد. ولهذا يهمّ ترتيب الأحداث بقدر ما يهمّ زمن المشاركة.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ١. حدود الاستدلال من مصادر الدراسة</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ١. حدود الاستدلال من مصادر الدراسة"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>مصدر الدليل</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>ما يوضّحه</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>ما يبقى بحاجة إلى فحص</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>الاختبار البعدي</strong></p></td><td><p dir="rtl" lang="ar" >الفهم الذي أظهره الطالب عقب التدريس.</p></td><td><p dir="rtl" lang="ar" >قدرته على إعادة بناء التفسير بعد مرور وقت.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>الاختبار المؤجّل</strong></p></td><td><p dir="rtl" lang="ar" >مستوى الفهم عند المتابعة في مهمّة مناظرة.</p></td><td><p dir="rtl" lang="ar" >مقدار التغيّر لدى الطالب نفسه وتاريخ المراجعة السابقة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>الرسم والمقابلة</strong></p></td><td><p dir="rtl" lang="ar" >كيف اختار الطالب وحدة العدّ ونظّمها.</p></td><td><p dir="rtl" lang="ar" >مدى شيوع هذا التفسير خارج الحالات المدروسة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>سجلّ النشاط</strong></p></td><td><p dir="rtl" lang="ar" >تسلسل التوقّع والبناء والتلميح والمحاولات.</p></td><td><p dir="rtl" lang="ar" >استقلال الحلّ وانتقاله إلى مهمّة خارج الوسيط.</p></td></tr></tbody></table></div>
+<h2 dir="rtl" lang="ar" id="section-3" tabindex="-1"><strong>٥٫٢ مناقشة الفهم بعد التدريس</strong></h2>
+<p dir="rtl" lang="ar" >يبدأ تفسير السؤال الأول من فرقَي الشُّعب لدى المعلّمتين في جدول ٤ من الفصل الرابع. يعرض الباحث مقدار كلّ فرق واتجاهه، ثم يبحث في بنود الفهم عمّا يفسّر ظهوره. إذا تركز الفرق في تسمية عناصر المجسّم، ظلّ هذا شاهدًا تشخيصيًا مستقلًّا عن النتيجة الرئيسة الخاصة بالحجم.</p>
+<h3 dir="rtl" lang="ar" id="section-4" tabindex="-1"><strong>٥٫٢٫١ كيف قد يفيد فصل الطبقات؟</strong></h3>
+<p dir="rtl" lang="ar" >قد يساعد إخراج طبقة من البناء وإعادتها على إدراك أن الطبقات الداخلية مكتملة حتى إن حجبها الوجه الأمامي. وتقوى هذه القراءة إذا استطاع الطالب تحديد عدد المواضع في الطبقة، وتفسير عدد مرات تكرارها، وتمثيل ذلك في رسم جديد دون تشغيل خاصية الفصل.</p>
+<p dir="rtl" lang="ar" >يمكن الوصول إلى العلاقة نفسها بتفكيك نموذج محسوس. فإذا استطاع الطالب توضيح أن تغيير القاعدة يغيّر عدد المكعّبات في الطبقة وعدد الطبقات مع ثبات العدد الكلّي، كان تفسيره أقوى من مجرّد تكرار صيغة الضرب. وتساعد مقارنة الرسوم في الطريقتين على تعيين موضع الاختلاف إن ظهر.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ٢. احتمالات قراءة فرقَي المعلّمتين بعد التدريس</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ٢. احتمالات قراءة فرقَي المعلّمتين بعد التدريس"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>النمط المحتمل</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>السؤال التفسيري</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>الدليل المطلوب</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>اتفاق الفرقين في الاتجاه</strong></p></td><td><p dir="rtl" lang="ar" >هل ظهر التفوّق في المطالب الرياضية نفسها؟</p></td><td><p dir="rtl" lang="ar" >مقارنة تبرير الطبقات والوحدات والبُعد المجهول لدى كلّ معلّمة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>اختلاف الاتجاهين</strong></p></td><td><p dir="rtl" lang="ar" >هل حجبت قيمة المتوسط اختلافًا في التنفيذ؟</p></td><td><p dir="rtl" lang="ar" >زمن الاستكشاف، وترتيب التلميح، وخبرة الأفواج السابقة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>تقارب المتوسطين</strong></p></td><td><p dir="rtl" lang="ar" >هل تقاربت التفسيرات أم تعادلت مكاسب في بنود مختلفة؟</p></td><td><p dir="rtl" lang="ar" >توزيع الدرجات وحلول الطلبة عند طرفَي التوزيع ووسطه.</p></td></tr></tbody></table></div>
+<h3 dir="rtl" lang="ar" id="section-5" tabindex="-1"><strong>٥٫٢٫٢ الحضور والتحكّم في البيئة الغامرة</strong></h3>
+<p dir="rtl" lang="ar" >يفرّق نموذج ماكرانسكي وبيترسن (٢٠٢١)، كما عرضه القسم ٢٫٢٫٦، بين شعور المتعلّم بالحضور وشعوره بالقدرة على إحداث الفعل. يتيح هذا التمييز مناقشة ما إذا كان تحريك الوحدة قد خدم فحص فرضية رياضية، أو شغل الانتباه بضبط موضعها. ولا يقيس سجلّ النقرات وحده الحضور أو الدافعية أو الحمل المعرفي.</p>
+<h2 dir="rtl" lang="ar" id="section-6" tabindex="-1"><strong>٥٫٣ مناقشة الاحتفاظ والتغيّر الفردي</strong></h2>
+<p dir="rtl" lang="ar" >يعالج السؤال الثاني مقدار ما أظهره الطلبة من فهم بعد ثلاثة أسابيع. ويعالج السؤال الثالث مسار درجات من حضروا الموعدين. قد تبدأ شعبة من مستوى بعدي أعلى، ثم ينخفض متوسطها مع بقائه أعلى من متوسط الشعبة الأخرى. عندئذٍ تختلف إجابة «من أظهر فهمًا أعلى عند المتابعة؟» عن إجابة «لدى من كان الانخفاض أصغر؟».</p>
+<h3 dir="rtl" lang="ar" id="section-7" tabindex="-1"><strong>٥٫٣٫١ استعادة العلاقة بعد زوال المساعدة</strong></h3>
+<p dir="rtl" lang="ar" >توضح مراجعة سودرستروم وبيورك (٢٠١٥) الواردة في القسم ٢٫٣٫١٠ سبب التمييز بين الأداء أثناء التدريب وما يستطيع المتعلّم استرجاعه لاحقًا. في هذه الدراسة تُفحص قدرة الطالب على استحضار بنية الطبقة من رسم جديد بعد غياب اللون والحركة وإمكان تفكيك النموذج.</p>
+<p dir="rtl" lang="ar" >إذا استعاد الطالب القانون وكتب حاصل الضرب الصحيح، بقي تفسير العوامل موضع فحص. هل يدلّل على أن عدد الصفوف وعدد المكعّبات في الصف يحدّدان طبقة كاملة؟ وهل يفسّر ما يضيفه الارتفاع حين تبقى مساحة القاعدة ثابتة؟ تبيّن الإجابة إن كان الجزء المحتفَظ به إجراءً حسابيًا أو علاقةً بين الوحدات والأبعاد أو كليهما.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ٣. ما ينبغي فحصه قبل نسبة التغيّر إلى النسيان</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ٣. ما ينبغي فحصه قبل نسبة التغيّر إلى النسيان"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>الملاحظة الممكنة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>تفسير يستحقّ الفحص</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>المقارنة المناسبة</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>انخفاض الدرجة المؤجّلة</strong></p></td><td><p dir="rtl" lang="ar" >تغيّر مطلب الرسم أو عدد الخطوات بين الصورتين.</p></td><td><p dir="rtl" lang="ar" >فحص بنود مناظرة لها المطلب وسلّم التصحيح نفسيهما.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>ثبات الدرجة</strong></p></td><td><p dir="rtl" lang="ar" >تقدّم في تفسير الطبقات قابله تعثّر في اختيار الوحدة.</p></td><td><p dir="rtl" lang="ar" >قراءة أجزاء الحلّ ومقارنة الرسمين للشخص نفسه.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>ارتفاع الدرجة</strong></p></td><td><p dir="rtl" lang="ar" >مراجعة إضافية أو خبرة جديدة بالحجوم بين الموعدين.</p></td><td><p dir="rtl" lang="ar" >سجلّ التدريس خلال المتابعة وتوقيت المهمّة الفعلي.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>تغيّر متوسط الشعبة</strong></p></td><td><p dir="rtl" lang="ar" >اختلاف الحاضرين في القياسين.</p></td><td><p dir="rtl" lang="ar" >مقارنة نتائج الموعدين لجميع الحاضرين بنتائج أصحاب الدرجتين.</p></td></tr></tbody></table></div>
+<h3 dir="rtl" lang="ar" id="section-8" tabindex="-1"><strong>٥٫٣٫٢ حدود المقارنة الزمنية</strong></h3>
+<p dir="rtl" lang="ar" >يصف الفاصل المحدّد في هذه الدراسة احتفاظًا على مدى ثلاثة أسابيع. ويقتضي الحديث عن بقاء الفهم بعد فصل دراسي كامل قياسًا إضافيًا. كما يحتاج القول بتغيّر أثر التدريس بمرور الوقت إلى مقارنة مباشرة تراعي تكرار القياس وتجمّع الطلبة في شُعبهم.</p>
+<h2 dir="rtl" lang="ar" id="section-9" tabindex="-1"><strong>٥٫٤ مناقشة استراتيجيات العدّ والأخطاء</strong></h2>
+<p dir="rtl" lang="ar" >يعتمد تفسير السؤال الرابع على موضع الوحدة في رسم الطالب وعلى تفسيره لما عَدَّه. ففي صفّ من المكعّبات يمتدّ إلى الخلف قد يشير الطالب إلى المربّع المرئي، أو إلى المكعّب الذي يحمل هذا المربّع، أو إلى صفّ كامل يمثّله المكعّب الأمامي. يتعيّن تمييز هذه المعاني قبل إسناد الخطأ إلى مفهوم الحجم.</p>
+<h3 dir="rtl" lang="ar" id="section-10" tabindex="-1"><strong>٥٫٤٫١ الربط بالدراسات السابقة</strong></h3>
+<p dir="rtl" lang="ar" >يوجّه تحليل باتيستا وكليمنتس (١٩٩٦) في القسم ٢٫٣٫٢ النظر إلى انتقال الطالب من عدّ كلّ وجه منفصلًا إلى تنسيق المناظر في بناء واحد. ويثير مثال لاندوك في دراسة ريفينا وزملائها (٢٠١١)، المعروض في القسم ٢٫٣٫٣، سؤالًا عن قدرة طريقة العدّ على استيعاب طبقة بين طبقتين ظاهرتين.</p>
+<p dir="rtl" lang="ar" >يستطيع طالب الوصول إلى عدد صحيح في بناء مكوّن من طبقتين بعد عدّ الأمامية والخلفية. وعند إدخال طبقة ثالثة بينهما ينكشف ما إذا كان يربط عدد الطبقات بالعمق. هذا مثال تفسيري يساعد في قراءة الحلول عند جمعها، ولا يصف استجابة منسوبة إلى أحد طلبة الدراسة.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ٤. قراءة شواهد قد تبدو متشابهة</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ٤. قراءة شواهد قد تبدو متشابهة"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>الشاهد</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>ما يُستوضح من الطالب</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>حدود الحكم</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>عدّ وجهين متجاورين</strong></p></td><td><p dir="rtl" lang="ar" >أين يقع مكعّب الركن حين تعدّ من كلّ جهة؟</p></td><td><p dir="rtl" lang="ar" >يُحسم التكرار بتتبّع الوحدة نفسها من الجهتين.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>رسم طبقة واحدة</strong></p></td><td><p dir="rtl" lang="ar" >ما الذي تريد أن تبيّنه بهذه الطبقة؟</p></td><td><p dir="rtl" lang="ar" >قد تمثّل الطبقة وحدة مركّبة تتكرّر في بقية البناء.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>إجابة بوحدة مربّعة</strong></p></td><td><p dir="rtl" lang="ar" >ما الذي تقيسه هذه الوحدة في رسمك؟</p></td><td><p dir="rtl" lang="ar" >يُفحص الفرق بين زلّة كتابة وعدّ وحدات سطح.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>توقّع خاطئ وبناء صحيح</strong></p></td><td><p dir="rtl" lang="ar" >متى غيّرت رأيك وما الذي لاحظته؟</p></td><td><p dir="rtl" lang="ar" >يُراجَع توقيت التلميح أو ظهور الحلّ مع تفسير الطالب.</p></td></tr></tbody></table></div>
+<h3 dir="rtl" lang="ar" id="section-11" tabindex="-1"><strong>٥٫٤٫٢ الحالات التي تخالف التفسير</strong></h3>
+<p dir="rtl" lang="ar" >إذا دعمت حصيلة الدرجات قراءة معيّنة، يستحقّ الفحص طالب أظهر الاستراتيجية المتوقّعة في الطريقة الأخرى، أو طالب أتقن البناء ولم يفسّر الرسم المستقلّ. تكشف هذه الحالات الشروط التي ينطبق فيها التفسير. ولا تسمح المقابلات القصدية وحدها بتقدير نسبة انتشار نمط في شعبة كاملة.</p>
+<h2 dir="rtl" lang="ar" id="section-12" tabindex="-1"><strong>٥٫٥ حدود الدراسة وقوّة الاستنتاج</strong></h2>
+<p dir="rtl" lang="ar" >يُحدّد تخصيص الشُّعب مدى الثقة التي يمكن إسنادها إلى الفروق. يعمل الطلبة داخل أربع شُعب، وتشرف كلّ معلّمة على شعبتين. يتيح ذلك قراءة المقارنة لدى كلّ معلّمة، مع بقاء خصائص الشعبة ووقت الدرس والخبرة السابقة عوامل محتملة في تفسيرها.</p>
+<h3 dir="rtl" lang="ar" id="section-13" tabindex="-1"><strong>٥٫٥٫١ ما الذي تغيّره خبرة السابع «ب»؟</strong></h3>
+<p dir="rtl" lang="ar" >سبق القياس الأوّلي لقاءان لكلّ فوج من «ب». وقد بدأ بعض الطلبة بناء المجسّمات أو شاهدوا الحلّ. يمكن أن يظهر أثر هذه الخبرة في الدرجة الأوّلية نفسها، لذلك يصعب تقدير مقدار التحسّن منذ اللحظة السابقة لأيّ استخدام للتطبيق.</p>
+<p dir="rtl" lang="ar" >تبقى «ب» في المقارنة وفق تخصيصها. وإذا تأكّد خلوّ «د» و«ج» من محتوى سابق للقياس، يتيح فرق هاتين الشعبتين فحصًا وصفيًا لاتساق النمط. اختلافه عن فرق «ب» و«أ» قد يتصل بالخبرة السابقة أو بالعوامل الخاصة بالشُّعب والمعلّمتين، ولا يعزل أثر اللقاءين.</p>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ٥. قيود الاستنتاج وكيف تُعرض للقارئ</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ٥. قيود الاستنتاج وكيف تُعرض للقارئ"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>القيد</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>أثره المحتمل</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>ما يوضّح حجمه</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>أربع شُعب في مدرسة واحدة</strong></p></td><td><p dir="rtl" lang="ar" >محدودية تقدير التباين بين الشُّعب والتعميم خارجها.</p></td><td><p dir="rtl" lang="ar" >عرض كلّ زوج على حدة وإرفاق محضر التخصيص عند التحقّق منه.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>اختلاف التعرّض قبل القياس</strong></p></td><td><p dir="rtl" lang="ar" >تداخل التهيئة التقنية مع فرص تعلّم الحجم.</p></td><td><p dir="rtl" lang="ar" >وصف الخطوات المؤكّدة والمجهولة وتوقيت مشاهدة الحلّ.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>الفقد في المتابعة</strong></p></td><td><p dir="rtl" lang="ar" >قد يختلف من أكملوا الموعدين عمّن غابوا.</p></td><td><p dir="rtl" lang="ar" >توزيع الغياب وأسبابه ودرجات المتابَعين المتاحة عند البداية.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>التدريب المتاح بين الموعدين</strong></p></td><td><p dir="rtl" lang="ar" >قد يختلف مقدار المراجعة الفعلية بين الطلبة.</p></td><td><p dir="rtl" lang="ar" >تواريخ الإتاحة وسجلّ المشاركة ومصادر المراجعة الأخرى.</p></td></tr></tbody></table></div>
+<h3 dir="rtl" lang="ar" id="section-14" tabindex="-1"><strong>٥٫٥٫٢ تفسير عدم اليقين</strong></h3>
+<p dir="rtl" lang="ar" >مع زوجين فقط من الشُّعب، يتعذّر بلوغ مستوى ٠٫٠٥ بالاختبار الدقيق ضمن شروط القرعة المبيّنة في القسم ٤٫٧٫١. لذلك لا يكفي غياب الدلالة للحكم بتكافؤ الطريقتين، ولا يكفي فرق موجب في شعبة واحدة لإثبات تفوّق عام.</p>
+<h2 dir="rtl" lang="ar" id="section-15" tabindex="-1"><strong>٥٫٦ توصيات مرتبطة بالأدلّة وآفاق البحث</strong></h2>
+<p dir="rtl" lang="ar" >يمكن منذ مرحلة التخطيط توحيد المهمّة الرياضية، وإتاحة وقت مستقلّ لكتابة التوقّع، وتسجيل لحظة تقديم التلميح في الطريقتين. هذه إجراءات لضبط المقارنة. أمّا اختيار طريقة للتوسّع في التدريس فيعتمد على نتائج الفهم والاحتفاظ، وما تحتاجه كلّ طريقة من وقت وتجهيز.</p>
+<h3 dir="rtl" lang="ar" id="section-16" tabindex="-1"><strong>٥٫٦٫١ قرارات تدريسية مشروطة بما تكشفه الحلول</strong></h3>
+<p dir="rtl" lang="ar" class="caption"><strong>جدول ٦. من شواهد الفهم إلى إجراء صفّي يمكن مراجعته</strong></p>
+<span class="hint">مرّر الجدول أفقيًا لقراءة جميع الأعمدة.</span><div class="table" tabindex="0" role="region" aria-label="جدول ٦. من شواهد الفهم إلى إجراء صفّي يمكن مراجعته"><table class="normal" dir="rtl"><thead><tr><th scope="col"><p dir="rtl" lang="ar" ><strong>إذا ظهر هذا النمط</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>إجراء مقترح للمعلّمة</strong></p></th><th scope="col"><p dir="rtl" lang="ar" ><strong>كيف يُفحص أثره؟</strong></p></th></tr></thead><tbody><tr><td><p dir="rtl" lang="ar" ><strong>إغفال الطبقات الداخلية</strong></p></td><td><p dir="rtl" lang="ar" >يحدّد الطالب مواضع الوحدات المتوقّعة ثم يكشف طبقة واحدة ويعيد تركيبها.</p></td><td><p dir="rtl" lang="ar" >يشرح طبقة مخفيّة في رسم مختلف دون كشفها.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>خلط مساحة الوجه بالحجم</strong></p></td><td><p dir="rtl" lang="ar" >تُثبّت القاعدة وتُضاف طبقة، ويصف الطالب ما بقي ثابتًا وما تغيّر.</p></td><td><p dir="rtl" lang="ar" >يمثّل مساحة القاعدة بوحدات مربّعة والحجم بوحدات مكعّبة.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>نجاح البناء مع ضعف التفسير</strong></p></td><td><p dir="rtl" lang="ar" >يُوقَف العرض قبل كشف العدد، ويُطلب رسم وخطوة تبرير لكلّ عامل.</p></td><td><p dir="rtl" lang="ar" >يحلّ مسألة مستقلّة ويعلّل اختيار الأبعاد.</p></td></tr><tr><td><p dir="rtl" lang="ar" ><strong>تعطّل المحاولة بسبب التحكّم</strong></p></td><td><p dir="rtl" lang="ar" >يُفصل التدريب على حمل المجسّم وتثبيته عن المهمّة الرياضية.</p></td><td><p dir="rtl" lang="ar" >يُراجع زمن البناء وأسباب إعادة المحاولة مع شرح الطالب.</p></td></tr></tbody></table></div>
+<p dir="rtl" lang="ar" >تُبرمج أيّ أنشطة علاجية إضافية مرتبطة ببنود الدراسة بعد استكمال القياس المؤجّل للشُّعب الأربع، أو تُوثّق إذا استدعت حاجة الطالب تقديمها في وقت أبكر. ويُحفظ الفرق بين مراجعة تعليميّة وتغيير الدرجة البحثية.</p>
+<h3 dir="rtl" lang="ar" id="section-17" tabindex="-1"><strong>٥٫٦٫٢ بحوث لاحقة</strong></h3>
+<p dir="rtl" lang="ar" >يمكن توسيع الدراسة لتشمل عددًا أكبر من الشُّعب والمدارس، وإجراء القياس الأوّلي قبل أيّ عرض لمحتوى رياضي، وتجريب تدريب تقني محايد. ويسمح موعد متابعة أبعد بفحص استمرار تفسير الطبقات في مسائل تتغيّر فيها القاعدة أو يُطلب فيها بُعد مجهول.</p>
+<h3 dir="rtl" lang="ar" id="section-18" tabindex="-1"><strong>٥٫٦٫٣ الخلاصة المؤقّتة</strong></h3>
+<p dir="rtl" lang="ar" >يتطلّب الجواب النهائي بيان مقدار الفهم بعد التدريس، ومستواه عند المتابعة، والتغيّر لدى أصحاب الدرجتين، وما تكشفه الرسوم والتفسيرات. وحتى تتوافر هذه الأدلّة يظلّ اختيار الوسيط الأكثر ملاءمة سؤالًا مفتوحًا، وتبقى التوصيات أعلاه قابلة للمراجعة.</p>
+<footer><a rel="prev" href="chapter-4.html">الفصل السابق</a><a href="#top">أعلى الصفحة</a><a href="index.html#chapters">الفصول</a></footer></article></main>
+<script>
+const menu = document.querySelector('details'), small = matchMedia('(max-width:940px)');
+function sync(){ menu.open = !small.matches }
+sync();small.addEventListener('change',sync);
+menu.addEventListener('click',e=>{if(small.matches && e.target.closest('a')) menu.open=false});
+function select(){for(const a of menu.querySelectorAll('a')){if(a.hash===location.hash)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}}
+select();addEventListener('hashchange',select);
+</script></body></html>

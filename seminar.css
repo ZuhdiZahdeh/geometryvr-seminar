@@ -138,3 +138,7 @@ nav{gap:8px 14px;font-size:13px;line-height:1.9}
 footer .wrap{font-size:13px}
 }
 @media print{header,.hero .art,.actions,#teacher,footer,.btn,.links,.video,#presentation img{display:none!important}.hero,.tone{background:white}.hero .copy{width:100%;padding:0}.hero h1,.hero .lead,.hero .kicker{color:black}.hero h1{font-size:28px}.hero h1 br{display:none}.wrap{width:100%}section.pad{padding:16px 0}.chapters,#presentation .wrap,#measurement .detail{display:block}.chapters article,.sheet,.time li{break-inside:avoid}a{color:black}p{font-size:12pt}}
+
+.chapter-drafts{margin:28px 0 15px;border-right:4px solid #cb6325;background:#fff6ec;padding:16px 20px;color:#663300;border-radius:10px}
+.chapter-drafts h3{font-size:1.2rem;margin:0 0 5px}.chapter-drafts p{margin:0;font-size:1rem}
+@media(min-width:840px){.chapters.draftgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
